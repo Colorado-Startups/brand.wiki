@@ -21,34 +21,43 @@ flowchart LR
 |---|---|
 | Latest release | [`v5.0.0-rc.3`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.3) (`e3a4d60`, signed tag `2276154` `true valid`, [run 48448924994](https://github.com/Colorado-Startups/brand/actions/runs/48448924994), Decision 126 + [`#250`](https://github.com/Colorado-Startups/brand/issues/250)/[`#252`](https://github.com/Colorado-Startups/brand/pull/252)) |
 | Previous RC & proof | [`v5.0.0-rc.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.2) (`f30d325`, signed tag `7ba9319`, proof [`#251`](https://github.com/Colorado-Startups/brand/pull/251)) + Luma `og:image` `1200x630` live ([`#226`](https://github.com/Colorado-Startups/brand/issues/226) closed) |
-| Strategy 2026 proofs | Refreshed all 6 Colorado pillar proofs ([`#253`](https://github.com/Colorado-Startups/brand/pull/253) at `c4054a3`) |
+| Recent merges | [`#253`](https://github.com/Colorado-Startups/brand/pull/253) (`c4054a3`, 2026 strategy pillar proofs), [`#255`](https://github.com/Colorado-Startups/brand/pull/255) (`a222fa4`, docs & plan sync), [`#254`](https://github.com/Colorado-Startups/brand/issues/254) closed (Canva Slide 2 fixed to `CC0 1.0`, `378`, `v5.0.0-rc.3`) |
 | Shipped assets (`dist/`) | 378 files (`373` in `dist/brand.json`, including 6 region social cards) |
 | Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) (0 rendered-audit findings, 2,385 colors) |
 | Locked 6 regions | Photon Mountain · Fusion Canyon · Space Peak · Therma Mesa · Aero Plateau · Genome Basin |
 | Interactive assets | 11 Rive `.riv` scenes (native `replay`), 7 `.glb` 3D crests |
 | Spend | `$0` (free GitHub runners + local Pillow/shasum) |
 
-## 🧩 Editable Templates (`#151`)
+## 🚀 Next Session Pickup (Ordered by Priority)
+
+```mermaid
+flowchart LR
+  P1_151["1. P1: #151 Draft #256\nSwap Express Publish Remix Link"] --> GEO["2. Held Lock: 1d628aa5 Geo PR\n(< 100 sq mi regions in Brand)"]
+  W3["3. P1: W3 Consumers on rc.3\nC1..C5, C8..C10 (Lane 3 active; C6 .github#42 Done)"] --> P0_150(["4. P0: #150 Signed v5.0.0\nGate R Passes"])
+  GEO --> P0_150 --> W4["5. P2/P3 W4 Finish\n#232 Clips · #149 Scan · #92 Tabs · #91 · #248"]
+```
+
+| Order | Priority | Issue / Card | Owner / Dependency | Next Concrete Action |
+|---:|---|---|---|---|
+| 1 | `P0` | [`#150`](https://github.com/Colorado-Startups/brand/issues/150) Release `v5.0.0` | Held for `1d628aa5` Geo PR + W3 | Cut signed `v5.0.0` after `1d628aa5` Part 2 (`decisions.md` + `data/world.yaml`) merges & W3 consumers pass Gate R |
+| 2 | `P1` | [`#151`](https://github.com/Colorado-Startups/brand/issues/151) Editable Templates | Draft [`#256`](https://github.com/Colorado-Startups/brand/pull/256) (`ef06db9`, CI green) | Set Adobe Express to `Share -> Publish -> Allow others to remix`, swap URL in `templates/kit.yaml` + `U41.md`, rebuild `dist/brand.json`, resolve Devin thread, merge `#256` |
+| 3 | `P1` | `C1..C4, C8..C10` (`rc.3`) | Active under **Lane 3** (`73c2227e`) | Let Lane 3 pin `v5.0.0-rc.3` across `website` + 6 place repos (`.github` `C6` already on `rc.3` via `.github#42`); watch `1d628aa5` geo update |
+| 4 | `P1` | `C5` (`coloradostartups-site`) | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Pin `v5.0.0-rc.3` (`e3a4d60`) for volunteer kit and cards |
+| 5 | `P2` | [`#232`](https://github.com/Colorado-Startups/brand/issues/232) Website brand clips | Wait for `website` `W2` | Coordinate with Lane 3 (`coloradostartups.org`) to swap finished region clips |
+| 6 | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | After `v5.0.0` tag | Run section 15 final scan across every Brand Guide page and asset |
+| 7 | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | After `v5.0.0` tag | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
+| 8 | `P3` | [`#91`](https://github.com/Colorado-Startups/brand/issues/91) Claude Design System | Owner call | Confirm closing as superseded under decision 123 (Figma `View` seat also noted in `U41`) |
+| 9 | `P3` | [`#248`](https://github.com/Colorado-Startups/brand/issues/248) Therma Mesa art | Owner call (`$0` lane) | Keep placeholder or commission Durango / Florida Mesa geothermal repaint post-`v5.0.0` |
+
+## 🧩 Editable Templates (`#151`, Staged in Draft [`#256`](https://github.com/Colorado-Startups/brand/pull/256))
 
 | Platform | Asset | Link | Share Status |
 |---|---|---|---|
-| **Google Slides** | 13-slide Master Brand v5 Deck | [Open](https://docs.google.com/presentation/d/1XkKlJbjyIo05fP3h2ZtRk3HiKWv2GRPU2JbRWe_HA24/edit?usp=sharing) · [Copy](https://docs.google.com/presentation/d/1XkKlJbjyIo05fP3h2ZtRk3HiKWv2GRPU2JbRWe_HA24/copy) | ✅ Public (`anyoneWithLink`) |
-| **Canva Presentation** | 5-slide Brand v5 Deck (`DAHdSWTMxFM`) | [`canva.link/b2rfldjdzxgwb4n`](https://canva.link/b2rfldjdzxgwb4n) · [View](https://www.canva.com/d/FscvkGP0zuYQisT) | ✅ Public (`Anyone with the link`) |
-| **Canva Social & Event** | Spotlight + Event Cover (`FAHdSXPtyH8`) | [Folder](https://www.canva.com/folder/FAHdSXPtyH8) · [Social](https://www.canva.com/d/pX0lktVbQP7_CX1) · [Event](https://www.canva.com/d/E62dhSUHQZInYNI) | 🟨 Built in folder (individual public links optional) |
-| **Adobe Express** | 13-slide Brand v5 Deck | [Project](https://express.adobe.com/id/urn:aaid:sc:US:924f5798-a737-40ec-be2f-f7cc4c78dca7) | ⏳ Built; Share click pending |
-
-## 📌 Open Work
-
-| Issue | Scope | Wave / Priority |
-|---|---|---|
-| [`#150`](https://github.com/Colorado-Startups/brand/issues/150) | `v5.0.0` release line (`alpha.2` to `rc.3` shipped; `v5.0.0` after W3 consumers) | `P0` · In Progress |
-| [`#151`](https://github.com/Colorado-Startups/brand/issues/151) | Editable templates + Brand Guide links PR | `P1` · In Progress |
-| [`#232`](https://github.com/Colorado-Startups/brand/issues/232) | Place finished brand clips on `coloradostartups.org` | `P2` · W3 (`C4`) |
-| [`#149`](https://github.com/Colorado-Startups/brand/issues/149) | Quality final scan of every page and asset (`U42`) | `P2` · W4 |
-| [`#91`](https://github.com/Colorado-Startups/brand/issues/91) | Legacy `claude.ai` Design System artifact (candidate to close under decision 123) | `P3` · W4 |
-| [`#92`](https://github.com/Colorado-Startups/brand/issues/92) | Quality feature tabs with speed and consumption (`U40`) | `P3` · W4 |
-| [`#248`](https://github.com/Colorado-Startups/brand/issues/248) | Optional Durango / Florida Mesa geothermal art refresh for Therma Mesa | `P3` · Optional |
-| [`#254`](https://github.com/Colorado-Startups/brand/issues/254) | Canva Presentation slide 2 `CC0 1.0` typo, `378`/`rc.3` count, and slide 4 spacing | `P3` · Bug |
+| **Google Slides** | 13-slide Master Brand v5 Deck | [One-click Copy](https://docs.google.com/presentation/d/1XkKlJbjyIo05fP3h2ZtRk3HiKWv2GRPU2JbRWe_HA24/copy) · [View](https://docs.google.com/presentation/d/1XkKlJbjyIo05fP3h2ZtRk3HiKWv2GRPU2JbRWe_HA24/edit?usp=sharing) | ✅ Public (`anyoneWithLink` reader) |
+| **Canva Deck** | 5-slide Brand v5 Deck (`DAHdSWTMxFM`) | [`canva.link/b2rfldjdzxgwb4n`](https://canva.link/b2rfldjdzxgwb4n) | ✅ Public (`Anyone with the link`, `Can view`; `#254` fixed & closed) |
+| **Canva Social** | `1080x1080` Spotlight (`DAHdSbQwMG0`) | [`canva.link/97rm4yocqtlfk12`](https://canva.link/97rm4yocqtlfk12) | ✅ Public (`Anyone with the link`, `Can view`) |
+| **Canva Event Cover** | `1600x800` Banner (`DAHdSWmxUUM`) | [`canva.link/0zghduwth2y36yi`](https://canva.link/0zghduwth2y36yi) | ✅ Public (`Anyone with the link`, `Can view`) |
+| **Adobe Express** | 13-slide Brand v5 Deck | [Project](https://express.adobe.com/id/urn:aaid:sc:US:924f5798-a737-40ec-be2f-f7cc4c78dca7?category=search&pageId=ae8a0633-4843-43c2-ae86-5c594c8de781) | ⏳ Needs `Share -> Publish -> Published link` with `Allow others to remix` before merging `#256` |
 
 ## 🏔️ Locked 6-Region Matrix (Decision 125)
 
@@ -59,7 +68,7 @@ flowchart LR
 | **Space Peak** | `spacepeak.co` | Pikes Peak · Colorado Springs, Manitou Springs | Bluebird (`#71BFFF`) |
 | **Therma Mesa** | `thermamesa.co` | Florida Mesa & San Juan Basin · Durango, Pagosa Springs | Meadow (`#75E07C`) |
 | **Aero Plateau** | `aeroplateau.co` | Colorado High Plains · Centennial, Watkins, Littleton, Lone Tree | Red Rocks (`#FD7276`) |
-| **Genome Basin** | `genomebasin.co` | Denver Basin · Aurora (Fitzsimons & CU Anschutz) | Hanging Lake (`#14DFE0`) |
+| **Genome Basin** | `genomebasin.co` | Denver Basin · Aurora (Fitzsimons & CU Anschutz; `< 100 sq mi` geo update in flight) | Hanging Lake (`#14DFE0`) |
 
 ## 📚 Canonical Docs
 
