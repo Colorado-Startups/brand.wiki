@@ -22,14 +22,14 @@ flowchart LR
 |---|---|
 | Latest release | [`v5.0.0-rc.3`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.3) (`e3a4d60`, signed tag `2276154` `true valid`, [run 48448924994](https://github.com/Colorado-Startups/brand/actions/runs/48448924994), Decision 126 + [`#250`](https://github.com/Colorado-Startups/brand/issues/250)/[`#252`](https://github.com/Colorado-Startups/brand/pull/252)) |
 | Previous RC & proof | [`v5.0.0-rc.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.2) (`f30d325`, signed tag `7ba9319`, proof [`#251`](https://github.com/Colorado-Startups/brand/pull/251)) + Luma `og:image` `1200x630` live ([`#226`](https://github.com/Colorado-Startups/brand/issues/226) closed) |
-| Recent merges & closures | [`#257`](https://github.com/Colorado-Startups/brand/pull/257) (`8a6ec81`, Decision 127 `< 100 sq mi` regions & central Aurora), [`#256`](https://github.com/Colorado-Startups/brand/pull/256) (`874c91b`, closes [`#151`](https://github.com/Colorado-Startups/brand/issues/151), 5 editable templates live in `#templates`), [`#91`](https://github.com/Colorado-Startups/brand/issues/91) closed (decision 123), [`#254`](https://github.com/Colorado-Startups/brand/issues/254) closed, [`#253`](https://github.com/Colorado-Startups/brand/pull/253) (`c4054a3`), [`#255`](https://github.com/Colorado-Startups/brand/pull/255) (`a222fa4`) |
+| Recent merges & closures | [`#258`](https://github.com/Colorado-Startups/brand/pull/258) (`b328351`, `39/1/9` handoff docs + Owner Q1-Q3 + queue), [`#257`](https://github.com/Colorado-Startups/brand/pull/257) (`8a6ec81`, Decision 127 `< 100 sq mi` regions & central Aurora), [`#256`](https://github.com/Colorado-Startups/brand/pull/256) (`874c91b`, closes [`#151`](https://github.com/Colorado-Startups/brand/issues/151), 5 editable templates live in `#templates`), [`#91`](https://github.com/Colorado-Startups/brand/issues/91) closed (decision 123), [`#254`](https://github.com/Colorado-Startups/brand/issues/254) closed, [`#253`](https://github.com/Colorado-Startups/brand/pull/253) (`c4054a3`), [`#255`](https://github.com/Colorado-Startups/brand/pull/255) (`a222fa4`) |
 | Shipped assets (`dist/`) | 378 files (`373` in `dist/brand.json`, including 6 region social cards) |
 | Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) (0 rendered-audit findings, 2,385 colors, 5 editable links) |
 | Locked 6 regions | Photon Mountain · Fusion Canyon · Space Peak · Therma Mesa · Aero Plateau · Genome Basin |
 | Interactive assets | 11 Rive `.riv` scenes (native `replay`), 7 `.glb` 3D crests |
 | Spend | `$0` (free GitHub runners + Chrome + Starter tiers) |
 
-## 🚀 Next Session Pickup (Ordered by Priority)
+## 🚀 Next Session Pickup (Ordered by Priority, `39 Done · 1 Doing · 9 To do` · Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) `0..12`)
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
@@ -41,7 +41,7 @@ flowchart LR
 | Order | Priority | Issue / Card | Owner / Dependency | Next Concrete Action |
 |---:|---|---|---|---|
 | 1 | `P0` | [`#150`](https://github.com/Colorado-Startups/brand/issues/150) Release `v5.0.0` | Ready after W3 consumers pass Gate R | Cut signed `v5.0.0` once Wave-4 consumers pass Gate R (`website#217` and `brand#257` Decision 127 already merged) |
-| 2 | `P1` | `C1..C4, C8..C10` (`rc.3`) | Active Wave-4 consumer PRs | Merge open Wave-4 PRs pinned to `v5.0.0-rc.3` and `< 100 sq mi` regions (`.github` `C6` already on `rc.3` via `.github#42`) |
+| 2 | `P1` | `C1..C4, C8..C10` (`rc.3`) | Active Wave-4 consumer PRs | Merge open Wave-4 PRs (`space-peak#302`, `photon-mountain#140`, `fusion-canyon#43`, `genome-basin#10`, `aero-plateau#10`, `therma-mesa#10`) pinned to `v5.0.0-rc.3` and `< 100 sq mi` regions (`.github` `C6` already on `rc.3` via `.github#42` `a967a6f`) |
 | 3 | `P1` | `C5` (`coloradostartups-site`) | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Pin `v5.0.0-rc.3` (`e3a4d60`) for volunteer kit and cards |
 | 4 | `P2` | [`#232`](https://github.com/Colorado-Startups/brand/issues/232) Website brand clips | Wait for `website` `W2` | Coordinate with Lane 3 (`coloradostartups.org`) to swap finished region clips |
 | 5 | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | After `v5.0.0` tag | Run section 15 final scan across every Brand Guide page and asset (optional free Starter Figma Draft file if useful) |
