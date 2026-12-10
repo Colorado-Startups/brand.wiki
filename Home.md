@@ -1,6 +1,7 @@
 # 🎨 Colorado Startups Brand Wiki
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
   DATA["YAML & Tokens\ndata/ · tokens/"] --> TOOLS["Build & Gates\ntools/verify.sh"]
   TOOLS --> DIST["378 Shipped Assets\ndist/ · brand.json"]
@@ -21,7 +22,7 @@ flowchart LR
 |---|---|
 | Latest release | [`v5.0.0-rc.3`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.3) (`e3a4d60`, signed tag `2276154` `true valid`, [run 48448924994](https://github.com/Colorado-Startups/brand/actions/runs/48448924994), Decision 126 + [`#250`](https://github.com/Colorado-Startups/brand/issues/250)/[`#252`](https://github.com/Colorado-Startups/brand/pull/252)) |
 | Previous RC & proof | [`v5.0.0-rc.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.2) (`f30d325`, signed tag `7ba9319`, proof [`#251`](https://github.com/Colorado-Startups/brand/pull/251)) + Luma `og:image` `1200x630` live ([`#226`](https://github.com/Colorado-Startups/brand/issues/226) closed) |
-| Recent merges & closures | [`#256`](https://github.com/Colorado-Startups/brand/pull/256) (`874c91b`, closes [`#151`](https://github.com/Colorado-Startups/brand/issues/151), 5 editable templates live in `#templates`), [`#91`](https://github.com/Colorado-Startups/brand/issues/91) closed (decision 123), [`#254`](https://github.com/Colorado-Startups/brand/issues/254) closed, [`#253`](https://github.com/Colorado-Startups/brand/pull/253) (`c4054a3`), [`#255`](https://github.com/Colorado-Startups/brand/pull/255) (`a222fa4`) |
+| Recent merges & closures | [`#257`](https://github.com/Colorado-Startups/brand/pull/257) (`8a6ec81`, Decision 127 `< 100 sq mi` regions & central Aurora), [`#256`](https://github.com/Colorado-Startups/brand/pull/256) (`874c91b`, closes [`#151`](https://github.com/Colorado-Startups/brand/issues/151), 5 editable templates live in `#templates`), [`#91`](https://github.com/Colorado-Startups/brand/issues/91) closed (decision 123), [`#254`](https://github.com/Colorado-Startups/brand/issues/254) closed, [`#253`](https://github.com/Colorado-Startups/brand/pull/253) (`c4054a3`), [`#255`](https://github.com/Colorado-Startups/brand/pull/255) (`a222fa4`) |
 | Shipped assets (`dist/`) | 378 files (`373` in `dist/brand.json`, including 6 region social cards) |
 | Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) (0 rendered-audit findings, 2,385 colors, 5 editable links) |
 | Locked 6 regions | Photon Mountain · Fusion Canyon · Space Peak · Therma Mesa · Aero Plateau · Genome Basin |
@@ -31,15 +32,16 @@ flowchart LR
 ## 🚀 Next Session Pickup (Ordered by Priority)
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  GEO["1. Held Lock: 1d628aa5 Geo PR\n(< 100 sq mi regions in Brand)"] --> P0_150(["3. P0: #150 Signed v5.0.0\nGate R Passes"])
-  W3["2. P1: W3 Consumers on rc.3\nC1..C5, C8..C10 (Lane 3 active; C6 .github#42 Done)"] --> P0_150 --> W4["4. P2/P3 W4 Finish\n#232 Clips · #149 Scan · #92 Tabs · Optional Figma Starter Draft · #248 ($0)"]
+  GEO["✅ Geo PR Done: website#217 + brand#257\n(< 100 sq mi regions, Decision 127)"] --> P0_150(["2. P0: #150 Signed v5.0.0\nGate R Passes"])
+  W3["1. P1: W3 Consumers on rc.3\nC1..C5, C8..C10 (Wave-4 PRs open; C6 .github#42 Done)"] --> P0_150 --> W4["3. P2/P3 W4 Finish\n#232 Clips · #149 Scan · #92 Tabs · Optional Figma Starter Draft · #248 ($0)"]
 ```
 
 | Order | Priority | Issue / Card | Owner / Dependency | Next Concrete Action |
 |---:|---|---|---|---|
-| 1 | `P0` | [`#150`](https://github.com/Colorado-Startups/brand/issues/150) Release `v5.0.0` | Held for `1d628aa5` Geo PR + W3 | Cut signed `v5.0.0` after `1d628aa5` Part 2 (`decisions.md` + `data/world.yaml`) merges & W3 consumers pass Gate R |
-| 2 | `P1` | `C1..C4, C8..C10` (`rc.3`) | Active under **Lane 3** (`73c2227e`) | Let Lane 3 pin `v5.0.0-rc.3` across `website` + 6 place repos (`.github` `C6` already on `rc.3` via `.github#42`); watch `1d628aa5` geo update |
+| 1 | `P0` | [`#150`](https://github.com/Colorado-Startups/brand/issues/150) Release `v5.0.0` | Ready after W3 consumers pass Gate R | Cut signed `v5.0.0` once Wave-4 consumers pass Gate R (`website#217` and `brand#257` Decision 127 already merged) |
+| 2 | `P1` | `C1..C4, C8..C10` (`rc.3`) | Active Wave-4 consumer PRs | Merge open Wave-4 PRs pinned to `v5.0.0-rc.3` and `< 100 sq mi` regions (`.github` `C6` already on `rc.3` via `.github#42`) |
 | 3 | `P1` | `C5` (`coloradostartups-site`) | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Pin `v5.0.0-rc.3` (`e3a4d60`) for volunteer kit and cards |
 | 4 | `P2` | [`#232`](https://github.com/Colorado-Startups/brand/issues/232) Website brand clips | Wait for `website` `W2` | Coordinate with Lane 3 (`coloradostartups.org`) to swap finished region clips |
 | 5 | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | After `v5.0.0` tag | Run section 15 final scan across every Brand Guide page and asset (optional free Starter Figma Draft file if useful) |
@@ -57,23 +59,23 @@ flowchart LR
 | **Adobe Express** | 13-slide Brand v5 Deck (Slide 5 table swapped to free PNG) | [`express.adobe.com/publishedV2/...42a9911d`](https://express.adobe.com/publishedV2/urn:aaid:sc:US:42a9911d-f075-5a7b-ad48-362ab47db513) | ✅ Public (`Publish document` + `Allow remix`, HTTP `200`, anonymous `Remix` verified) |
 | **Figma Tokens** | 8 DTCG token files (`dist/figma/`) | [`dist/figma/`](https://github.com/Colorado-Startups/brand/tree/main/dist/figma) | ✅ Shipped (`$0` Starter plan; optional free Starter Design file post-`v5.0.0`) |
 
-## 🏔️ Locked 6-Region Matrix (Decision 125)
+## 🏔️ Locked 6-Region Matrix (Decisions 125 & 127, All `< 100 sq mi`)
 
-| Region | Domain | Geography & Towns | Hue |
-|---|---|---|---|
-| **Photon Mountain** | `photonmountain.co` | Flatirons · Boulder, Golden, Arvada, Denver | Aspen Gold (`#FFD100`) |
-| **Fusion Canyon** | `fusioncanyon.co` | Poudre Canyon · Fort Collins, Loveland, Windsor | Alpenglow (`#FF9B5A`) |
-| **Space Peak** | `spacepeak.co` | Pikes Peak · Colorado Springs, Manitou Springs | Bluebird (`#71BFFF`) |
-| **Therma Mesa** | `thermamesa.co` | Florida Mesa & San Juan Basin · Durango, Pagosa Springs | Meadow (`#75E07C`) |
-| **Aero Plateau** | `aeroplateau.co` | Colorado High Plains · Centennial, Watkins, Littleton, Lone Tree | Red Rocks (`#FD7276`) |
-| **Genome Basin** | `genomebasin.co` | Denver Basin · Aurora (Fitzsimons & CU Anschutz; `< 100 sq mi` geo update in flight) | Hanging Lake (`#14DFE0`) |
+| Region | Area | Domain | Geography & Towns | Hue |
+|---|---|---|---|---|
+| **Photon Mountain** | `75 sq mi` (`0.79x`) | `photonmountain.co` | Flatirons · Boulder, Golden, Arvada, Denver | Aspen Gold (`#FFD100`) |
+| **Fusion Canyon** | `81 sq mi` (`0.85x`) | `fusioncanyon.co` | Poudre Canyon · Fort Collins, Loveland, Windsor | Alpenglow (`#FF9B5A`) |
+| **Space Peak** | `89 sq mi` (`0.94x`) | `spacepeak.co` | Pikes Peak · Colorado Springs, Manitou Springs (`Fountain` on map) | Bluebird (`#71BFFF`) |
+| **Therma Mesa** | `97 sq mi` (`1.02x`) | `thermamesa.co` | Florida Mesa & San Juan Basin · Durango, Bayfield (`Pagosa Springs` nearby) | Meadow (`#75E07C`) |
+| **Aero Plateau** | `92 sq mi` (`0.97x`) | `aeroplateau.co` | Colorado High Plains · Centennial, Lone Tree, Greenwood Village (`Watkins` nearby) | Red Rocks (`#FD7276`) |
+| **Genome Basin** | `82 sq mi` (`0.86x`) | `genomebasin.co` | Denver Basin · Aurora (Fitzsimons & CU Anschutz), Glendale, Cherry Hills Village (Decision 127) | Hanging Lake (`#14DFE0`) |
 
 ## 📚 Canonical Docs
 
 | Document | Purpose |
 |---|---|
 | [`CLAUDE.md`](https://github.com/Colorado-Startups/brand/blob/main/CLAUDE.md) | Repo rules, precedence, verify command, PR workflow |
-| [`decisions.md`](https://github.com/Colorado-Startups/brand/blob/main/decisions.md) | Locked brand calls (decisions 1 to 126) |
+| [`decisions.md`](https://github.com/Colorado-Startups/brand/blob/main/decisions.md) | Locked brand calls (decisions 1 to 127) |
 | [`CHANGELOG.md`](https://github.com/Colorado-Startups/brand/blob/main/CHANGELOG.md) | Release notes and `Consumers must` checklists |
 | [`dist/README.md`](https://github.com/Colorado-Startups/brand/blob/main/dist/README.md) | Complete index of all 378 shipped files |
 | [`LICENSING.md`](https://github.com/Colorado-Startups/brand/blob/main/LICENSING.md) | CC0 1.0 marks, CC BY 3.0/2.0 art, Rive & Meshy terms |

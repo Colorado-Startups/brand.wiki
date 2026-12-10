@@ -1,12 +1,13 @@
 # 🏷️ Brand Releases
 
 ```mermaid
+%%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  B1(["✅ beta.1\ncd5a0cc"]) --> RC1(["✅ rc.1\nae89516"]) --> RC2(["✅ rc.2\nf30d325"]) --> RC3(["✅ rc.3\ne3a4d60"]) --> W3["🔄 W3 Consumers & Geo PR\nC1..C10 on rc.3 · 1d628aa5 Geo PR"] --> V5(["⬜ v5.0.0\nIssue #150"]) --> W4["⬜ W4 Finish\n#92 · #149 · #248 deferred ($0)"]
+  B1(["✅ beta.1\ncd5a0cc"]) --> RC1(["✅ rc.1\nae89516"]) --> RC2(["✅ rc.2\nf30d325"]) --> RC3(["✅ rc.3\ne3a4d60"]) --> GEO(["✅ Geo Sync\nwebsite#217 · brand#257"]) --> W3["🔄 W3 Consumers\nC1..C10 on rc.3 (C6 Done)"] --> V5(["⬜ v5.0.0\nIssue #150"]) --> W4["⬜ W4 Finish\n#92 · #149 · #248 deferred ($0)"]
   classDef done fill:#ECFDF5,stroke:#059669,color:#065F46
   classDef next fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
   classDef todo fill:#F8FAFC,stroke:#64748B,color:#334155
-  class B1,RC1,RC2,RC3 done
+  class B1,RC1,RC2,RC3,GEO done
   class W3 next
   class V5,W4 todo
 ```
