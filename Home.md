@@ -75,14 +75,15 @@ flowchart LR
 | Document | Purpose |
 |---|---|
 | [`CLAUDE.md`](https://github.com/Colorado-Startups/brand/blob/main/CLAUDE.md) | Repo rules, precedence, verify command, PR workflow |
-| [`decisions.md`](https://github.com/Colorado-Startups/brand/blob/main/decisions.md) | Locked brand calls (decisions 1 to 131) |
+| [`decisions.md`](https://github.com/Colorado-Startups/brand/blob/main/decisions.md) | Locked brand calls (decisions 1 to 132) |
 | [`CHANGELOG.md`](https://github.com/Colorado-Startups/brand/blob/main/CHANGELOG.md) | Release notes and `Consumers must` checklists |
 | [`dist/README.md`](https://github.com/Colorado-Startups/brand/blob/main/dist/README.md) | Complete index of all 378 shipped files |
 | [`LICENSING.md`](https://github.com/Colorado-Startups/brand/blob/main/LICENSING.md) | CC0 1.0 marks, CC BY 3.0/2.0 art, Rive & Meshy terms |
 | [`governance/releases/02-release-steps.md`](https://github.com/Colorado-Startups/brand/blob/main/governance/releases/02-release-steps.md) | Tagging, immutable release pipeline, consumer pulls |
 
-## 🔄 Latest Decision (`brand#264`)
+## 🔄 Latest Decisions (`brand#264`, `brand#266`)
 
-| Decision | Commit | Summary | Board |
+| Decision | Commit / PR | Summary | Board |
 | --- | --- | --- | --- |
+| Decision 132 | [`brand#266`](https://github.com/Colorado-Startups/brand/pull/266) | Rename platform/app to `Guildalf` / `Guildalf App` on 3 ecosystems (`GitHub + Cloudflare + MCP`), preserve `Communitas` Keeper, track portrait in [`#267`](https://github.com/Colorado-Startups/brand/issues/267) | [`Project #5`](https://github.com/orgs/Colorado-Startups/projects/5) |
 | Decision 131 | [`brand#264`](https://github.com/Colorado-Startups/brand/pull/264) (`8fd6a2a`) | `L0`-`L5` Trailhead-to-14er crests, resetting 30-day Sparks, 5-tab nav, canonical `/perks/`, Colorado Compute co-brand | [`Project #5`](https://github.com/orgs/Colorado-Startups/projects/5) |
