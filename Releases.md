@@ -15,7 +15,7 @@ flowchart LR
 
 | Tag | Commit | Tag Object | Assets Verified | Notes |
 |---|---|---|---|---|
-| [`v5.0.0-rc.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.2) | `f30d325` | `7ba9319` (`true valid`) | `brand-kit.zip` (`123,444,969` B), `organizer-kit.zip` (`73,352,813` B), `press-kit.zip` (`41,041,942` B), `SHA256SUMS` (`244` B) | Audit sweep (`#239` to `#244`), Luma preview (`#245`), 6-region rename (`#249`, decision 125) |
+| [`v5.0.0-rc.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.2) | `f30d325` | `7ba9319` (`true valid`) | `brand-kit.zip` (`123,444,969` B), `organizer-kit.zip` (`73,352,813` B), `press-kit.zip` (`41,041,942` B), `SHA256SUMS` (`244` B) | Audit sweep (`#239` to `#244`), Luma preview (`#245`, `#251`, closes `#226`), 6-region lock (`#249`, decision 125) |
 | [`v5.0.0-rc.1`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.1) | `ae89516` | `b90e193` (`true valid`) | 4 kit assets (`shasum -a 256 -c` OK) | Gate RC media, first `release.yml` publish (decision 122) |
 | [`v5.0.0-beta.1`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-beta.1) | `cd5a0cc` | `840ec54` (`true valid`) | None (pre-`release.yml` immutable release) | Gate B1 crests & templates |
 
