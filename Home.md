@@ -20,32 +20,33 @@ flowchart LR
 
 | Metric | State |
 |---|---|
-| Latest release | [**`v5.0.0`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0) (`862c358`, signed tag `0f274aa` `true valid`, [run 48483207475](https://github.com/Colorado-Startups/brand/actions/runs/48483207475), immutable `Latest`, Decisions 67 to 129, [PR #261](https://github.com/Colorado-Startups/brand/pull/261)) |
-| Previous RC & proof | [`v5.0.0-rc.3`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.3) (`e3a4d60`), [`v5.0.0-rc.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.2) (`f30d325`, proof [`#251`](https://github.com/Colorado-Startups/brand/pull/251)) + Luma `og:image` `1200x630` live ([`#226`](https://github.com/Colorado-Startups/brand/issues/226) closed) |
-| Recent merges & closures | [`#263`](https://github.com/Colorado-Startups/brand/pull/263) (`4fe48d6`, closes [`#262`](https://github.com/Colorado-Startups/brand/issues/262), Decision 130 registers `Webseidon` & `dist/social/webseidon.jpg`), [`#261`](https://github.com/Colorado-Startups/brand/pull/261) (`862c358`, closes [`#150`](https://github.com/Colorado-Startups/brand/issues/150) `v5.0.0`), [`#260`](https://github.com/Colorado-Startups/brand/pull/260) (`54ed853`, Decision 129 `<= 8` road soft target), [`#259`](https://github.com/Colorado-Startups/brand/pull/259) (`1c5b354`, Decision 128 major-road loops), [`#258`](https://github.com/Colorado-Startups/brand/pull/258) (`b328351`), [`#257`](https://github.com/Colorado-Startups/brand/pull/257) (`8a6ec81`, Decision 127), [`#256`](https://github.com/Colorado-Startups/brand/pull/256) (`874c91b`, closes [`#151`](https://github.com/Colorado-Startups/brand/issues/151)), [`#91`](https://github.com/Colorado-Startups/brand/issues/91) & [`#254`](https://github.com/Colorado-Startups/brand/issues/254) closed |
-| Characters (`data/world.yaml`) | Claudius (`live`), Linken (`live`), Legallas (`agents_page: false`), Webseidon (`agents_page: false` pending tag + [`website#231`](https://github.com/Colorado-Startups/website/issues/231)) |
+| Latest release | [**`v5.1.0`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.1.0) (`7b35c7a`, signed tag `a207068` `true valid`, [run 48638157652](https://github.com/Colorado-Startups/brand/actions/runs/48638157652), immutable `Latest`, Decisions 130 & 131 + `Webseidon` `agents_page: true`, [PR #265](https://github.com/Colorado-Startups/brand/pull/265)) |
+| Previous releases | [`v5.0.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0) (`862c358`), [`v5.0.0-rc.3`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.3) (`e3a4d60`), [`v5.0.0-rc.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.2) (`f30d325`, proof [`#251`](https://github.com/Colorado-Startups/brand/pull/251)) + Luma `og:image` `1200x630` live ([`#226`](https://github.com/Colorado-Startups/brand/issues/226) closed) |
+| Recent merges & closures | [`#265`](https://github.com/Colorado-Startups/brand/pull/265) (`7b35c7a`, `v5.1.0` + `Webseidon` `agents_page: true`), [`#264`](https://github.com/Colorado-Startups/brand/pull/264) (`8fd6a2a`, Decision 131), [`#263`](https://github.com/Colorado-Startups/brand/pull/263) (`4fe48d6`, closes [`#262`](https://github.com/Colorado-Startups/brand/issues/262), Decision 130 registers `Webseidon` & `dist/social/webseidon.jpg`), [`#261`](https://github.com/Colorado-Startups/brand/pull/261) (`862c358`, closes [`#150`](https://github.com/Colorado-Startups/brand/issues/150) `v5.0.0`), [`#260`](https://github.com/Colorado-Startups/brand/pull/260) (`54ed853`, Decision 129 `<= 8` road soft target), [`#259`](https://github.com/Colorado-Startups/brand/pull/259) (`1c5b354`, Decision 128 major-road loops) |
+| Characters (`data/world.yaml`) | Claudius (`live`), Linken (`live`), Webseidon (`live`, `agents_page: true` in `v5.1.0`), Legallas (`agents_page: false`) |
 | Shipped assets (`dist/`) | 378 files (`373` in `dist/brand.json`, including 6 region social cards) |
 | Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) (0 rendered-audit findings, 2,385 colors, 5 editable links) |
 | Locked 6 regions | Photon Mountain · Fusion Canyon · Space Peak · Therma Mesa · Aero Plateau · Genome Basin |
 | Interactive assets | 11 Rive `.riv` scenes (native `replay`), 7 `.glb` 3D crests |
 | Spend | `$0` (free GitHub runners + Chrome + Starter tiers) |
 
-## 🚀 Next Session Pickup (`45 Done · 0 Doing · 4 To do` · Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) `0..5`)
+## 🚀 Next Session Pickup (`81 Done · 0 Doing · 7 To do` · Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) `0..6`)
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  DONE["✅ v5.0.0 Shipped (#150 Closed)<br/>6 Places · C6/C7 · U41 · Decisions 127..129"] --> CONS["1. P1 Consumers on v5.0.0<br/>C4 website · C5 coloradostartups-site"] --> W4["2. P2/P3 Finish<br/>#232 Clips · #149 Scan · #92 Tabs · #248 ($0)"]
+  DONE["✅ v5.1.0 Shipped (Webseidon + Decision 131)<br/>378 Assets · #265 · Signed Tag a207068"] --> CONS["1. P1 Consumers on v5.1.0<br/>C4 website · C5 coloradostartups-site"] --> W4["2. P2/P3 Finish<br/>#232 Clips · #149 Scan · #92 Tabs · #248 · L0-L5 SVGs"]
 ```
 
 | Pos | Priority | Issue / Card | Owner / Dependency | Next Concrete Action |
 |---:|---|---|---|---|
-| `0` | `P1` | `C4` (`coloradostartups.org`) | `website` (`#224` D129 live) | Bump `brand.lock.json` to `v5.0.0` (`862c358`) and apply `CHANGELOG.md` `Consumers must` |
-| `1` | `P1` | `C5` (`coloradostartups-site`) | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Pull `v5.0.0` (`862c358`) volunteer kit and `Consumers must` items |
+| `0` | `P1` | `C4` (`coloradostartups.org`) | `website` (`#239` `v5.1.0` merged, closes `#231`) | `brand.lock.json` on `v5.1.0` (`7b35c7a`) & `Webseidon` live on `/agents/`; pair remaining `v5.0.0` region clips (`#232`) |
+| `1` | `P1` | `C5` (`coloradostartups-site`) | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Pull `v5.1.0` (`7b35c7a`) volunteer kit and `Consumers must` items |
 | `2` | `P2` | [`#232`](https://github.com/Colorado-Startups/brand/issues/232) Website brand clips | Paired with `C4` | Swap finished `v5.0.0` region clips on `coloradostartups.org` and verify live playback |
 | `3` | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | Unblocked by `v5.0.0` | Run plan section 15 final scan across every Brand Guide page and `dist/` asset (+ optional free Starter Figma Draft) |
 | `4` | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | Unblocked by `v5.0.0` | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
 | `5` | `P3` | [`#248`](https://github.com/Colorado-Startups/brand/issues/248) Therma Mesa art | Deferred post-`v5.0.0` (`$0` lane) | Paul confirmed `2026-12-09`: defer post-`v5.0.0` on `$0` render lane |
+| `6` | `P3` | `Design L0-L5 ascent SVG crest badges` | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Create Trailhead to 14er ascent SVG crest badge set (Decision 131) |
 
 ## 🧩 Editable Templates (`#151` Done, Live in [`#templates`](https://colorado-startups.github.io/brand/#templates))
 
