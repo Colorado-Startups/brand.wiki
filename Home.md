@@ -21,9 +21,9 @@ flowchart LR
 |---|---|
 | Latest release | [`v5.0.0-rc.3`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.3) (`e3a4d60`, signed tag `2276154` `true valid`, [run 48448924994](https://github.com/Colorado-Startups/brand/actions/runs/48448924994), Decision 126 + [`#250`](https://github.com/Colorado-Startups/brand/issues/250)/[`#252`](https://github.com/Colorado-Startups/brand/pull/252)) |
 | Previous RC & proof | [`v5.0.0-rc.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.2) (`f30d325`, signed tag `7ba9319`, proof [`#251`](https://github.com/Colorado-Startups/brand/pull/251)) + Luma `og:image` `1200x630` live ([`#226`](https://github.com/Colorado-Startups/brand/issues/226) closed) |
-| Recent closures | [`#91`](https://github.com/Colorado-Startups/brand/issues/91) closed (superseded by `dist/skill/` + `dist/figma/`), [`#254`](https://github.com/Colorado-Startups/brand/issues/254) closed (Canva Slide 2 `CC0 1.0`, `378`, `rc.3`), [`#253`](https://github.com/Colorado-Startups/brand/pull/253) (`c4054a3`), [`#255`](https://github.com/Colorado-Startups/brand/pull/255) (`a222fa4`) |
+| Recent merges & closures | [`#256`](https://github.com/Colorado-Startups/brand/pull/256) (`874c91b`, closes [`#151`](https://github.com/Colorado-Startups/brand/issues/151), 5 editable templates live in `#templates`), [`#91`](https://github.com/Colorado-Startups/brand/issues/91) closed (decision 123), [`#254`](https://github.com/Colorado-Startups/brand/issues/254) closed, [`#253`](https://github.com/Colorado-Startups/brand/pull/253) (`c4054a3`), [`#255`](https://github.com/Colorado-Startups/brand/pull/255) (`a222fa4`) |
 | Shipped assets (`dist/`) | 378 files (`373` in `dist/brand.json`, including 6 region social cards) |
-| Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) (0 rendered-audit findings, 2,385 colors) |
+| Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) (0 rendered-audit findings, 2,385 colors, 5 editable links) |
 | Locked 6 regions | Photon Mountain · Fusion Canyon · Space Peak · Therma Mesa · Aero Plateau · Genome Basin |
 | Interactive assets | 11 Rive `.riv` scenes (native `replay`), 7 `.glb` 3D crests |
 | Spend | `$0` (free GitHub runners + Chrome + Starter tiers) |
@@ -32,23 +32,21 @@ flowchart LR
 
 ```mermaid
 flowchart LR
-  NOW["1. P1 #151: Merge Ready PR #256\n5 Editable Links in Guide"] --> GEO["2. Held Lock: 1d628aa5 Geo PR\n(< 100 sq mi regions in Brand)"]
-  W3["3. P1: W3 Consumers on rc.3\nC1..C5, C8..C10 (Lane 3 active; C6 .github#42 Done)"] --> P0_150(["4. P0: #150 Signed v5.0.0\nGate R Passes"])
-  GEO --> P0_150 --> W4["5. P2/P3 W4 Finish\n#232 Clips · #149 Scan · #92 Tabs · Optional Figma Starter Draft · #248 ($0)"]
+  GEO["1. Held Lock: 1d628aa5 Geo PR\n(< 100 sq mi regions in Brand)"] --> P0_150(["3. P0: #150 Signed v5.0.0\nGate R Passes"])
+  W3["2. P1: W3 Consumers on rc.3\nC1..C5, C8..C10 (Lane 3 active; C6 .github#42 Done)"] --> P0_150 --> W4["4. P2/P3 W4 Finish\n#232 Clips · #149 Scan · #92 Tabs · Optional Figma Starter Draft · #248 ($0)"]
 ```
 
 | Order | Priority | Issue / Card | Owner / Dependency | Next Concrete Action |
 |---:|---|---|---|---|
 | 1 | `P0` | [`#150`](https://github.com/Colorado-Startups/brand/issues/150) Release `v5.0.0` | Held for `1d628aa5` Geo PR + W3 | Cut signed `v5.0.0` after `1d628aa5` Part 2 (`decisions.md` + `data/world.yaml`) merges & W3 consumers pass Gate R |
-| 2 | `P1` | [`#151`](https://github.com/Colorado-Startups/brand/issues/151) Editable Templates | PR [`#256`](https://github.com/Colorado-Startups/brand/pull/256) (`fa0bbc8`, Devin Review green) | Squash-merge `#256` once `ci / ci-ok` & `pr-reviewer` complete -> closes `#151` & updates `#templates` |
-| 3 | `P1` | `C1..C4, C8..C10` (`rc.3`) | Active under **Lane 3** (`73c2227e`) | Let Lane 3 pin `v5.0.0-rc.3` across `website` + 6 place repos (`.github` `C6` already on `rc.3` via `.github#42`); watch `1d628aa5` geo update |
-| 4 | `P1` | `C5` (`coloradostartups-site`) | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Pin `v5.0.0-rc.3` (`e3a4d60`) for volunteer kit and cards |
-| 5 | `P2` | [`#232`](https://github.com/Colorado-Startups/brand/issues/232) Website brand clips | Wait for `website` `W2` | Coordinate with Lane 3 (`coloradostartups.org`) to swap finished region clips |
-| 6 | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | After `v5.0.0` tag | Run section 15 final scan across every Brand Guide page and asset (optional free Starter Figma Draft file if useful) |
-| 7 | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | After `v5.0.0` tag | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
-| 8 | `P3` | [`#248`](https://github.com/Colorado-Startups/brand/issues/248) Therma Mesa art | Deferred post-`v5.0.0` (`$0` lane) | Paul confirmed `2026-12-09`: defer post-`v5.0.0` on `$0` render lane |
+| 2 | `P1` | `C1..C4, C8..C10` (`rc.3`) | Active under **Lane 3** (`73c2227e`) | Let Lane 3 pin `v5.0.0-rc.3` across `website` + 6 place repos (`.github` `C6` already on `rc.3` via `.github#42`); watch `1d628aa5` geo update |
+| 3 | `P1` | `C5` (`coloradostartups-site`) | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Pin `v5.0.0-rc.3` (`e3a4d60`) for volunteer kit and cards |
+| 4 | `P2` | [`#232`](https://github.com/Colorado-Startups/brand/issues/232) Website brand clips | Wait for `website` `W2` | Coordinate with Lane 3 (`coloradostartups.org`) to swap finished region clips |
+| 5 | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | After `v5.0.0` tag | Run section 15 final scan across every Brand Guide page and asset (optional free Starter Figma Draft file if useful) |
+| 6 | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | After `v5.0.0` tag | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
+| 7 | `P3` | [`#248`](https://github.com/Colorado-Startups/brand/issues/248) Therma Mesa art | Deferred post-`v5.0.0` (`$0` lane) | Paul confirmed `2026-12-09`: defer post-`v5.0.0` on `$0` render lane |
 
-## 🧩 Editable Templates (`#151`, Wired in [`#256`](https://github.com/Colorado-Startups/brand/pull/256))
+## 🧩 Editable Templates (`#151` Done, Live in [`#templates`](https://colorado-startups.github.io/brand/#templates))
 
 | Platform | Asset | Link | Share Status |
 |---|---|---|---|
