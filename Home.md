@@ -4,7 +4,7 @@
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
   DATA["YAML & Tokens\ndata/ · tokens/"] --> TOOLS["Build & Gates\ntools/verify.sh"]
-  TOOLS --> DIST["378 Shipped Assets\ndist/ · brand.json"]
+  TOOLS --> DIST["380 Shipped Assets\ndist/ · brand.json"]
   DIST --> GUIDE["Live Brand Guide\ncolorado-startups.github.io/brand/"]
   DIST --> KITS["Signed Releases\nbrand · organizer · press kits"]
   KITS --> SITES["6 Region & Org Sites\n.co network"]
@@ -24,7 +24,7 @@ flowchart LR
 | Previous releases | [`v5.2.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.2.0) (`a5e35ee`, [PR #268](https://github.com/Colorado-Startups/brand/pull/268)), [`v5.1.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.1.0) (`7b35c7a`), [`v5.0.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0) (`862c358`), [`v5.0.0-rc.3`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.3) (`e3a4d60`), [`v5.0.0-rc.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.2) (`f30d325`, proof [`#251`](https://github.com/Colorado-Startups/brand/pull/251)) + Luma `og:image` `1200x630` live ([`#226`](https://github.com/Colorado-Startups/brand/issues/226) closed) |
 | Recent merges & closures | [`#275`](https://github.com/Colorado-Startups/brand/pull/275) (`Decision 136`, `Perkules`), [`#273`](https://github.com/Colorado-Startups/brand/pull/273) (`b6ec2ed`, `v5.3.2`), [`#271`](https://github.com/Colorado-Startups/brand/pull/271) (`c40e82a`, Decision 134), [`#272`](https://github.com/Colorado-Startups/brand/pull/272) (`9b22ec8`, Decision 135), [`#268`](https://github.com/Colorado-Startups/brand/pull/268) (`a5e35ee`, `v5.2.0`), [`#266`](https://github.com/Colorado-Startups/brand/pull/266) (Decision 132), [`#265`](https://github.com/Colorado-Startups/brand/pull/265) (`7b35c7a`, `v5.1.0`) |
 | Characters (`data/world.yaml`) | Claudius (`live`), Linken (`live`), Webseidon (`live`, `agents_page: true`), Guildalf (`live`, `agents_page: true`, unified keeper + project identity), Legallas (`agents_page: false`), Assistwen (`#269` pending portrait); `TRADEMARKS.md`: +Perkules (`#274` pending portrait) |
-| Shipped assets (`dist/`) | 379 files (`374` in `dist/brand.json`, including 6 region social cards and `guildalf.jpg`) |
+| Shipped assets (`dist/`) | 380 files (`374` in `dist/brand.json`, including 6 region social cards and `guildalf.jpg`) |
 | Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) (0 rendered-audit findings, 2,385 colors, 5 editable links) |
 | Locked 6 regions | Photon Mountain · Fusion Canyon · Space Peak · Therma Mesa · Aero Plateau · Genome Basin |
 | Interactive assets | 11 Rive `.riv` scenes (native `replay`), 7 `.glb` 3D crests |
@@ -79,7 +79,7 @@ flowchart LR
 | [`CLAUDE.md`](https://github.com/Colorado-Startups/brand/blob/main/CLAUDE.md) | Repo rules, precedence, verify command, PR workflow |
 | [`decisions.md`](https://github.com/Colorado-Startups/brand/blob/main/decisions.md) | Locked brand calls (decisions 1 to 136) |
 | [`CHANGELOG.md`](https://github.com/Colorado-Startups/brand/blob/main/CHANGELOG.md) | Release notes and `Consumers must` checklists |
-| [`dist/README.md`](https://github.com/Colorado-Startups/brand/blob/main/dist/README.md) | Complete index of all 378 shipped files |
+| [`dist/README.md`](https://github.com/Colorado-Startups/brand/blob/main/dist/README.md) | Index of shipped assets (`380` files currently in `dist/`) |
 | [`LICENSING.md`](https://github.com/Colorado-Startups/brand/blob/main/LICENSING.md) | CC0 1.0 marks, CC BY 3.0/2.0 art, Rive & Meshy terms |
 | [`governance/releases/02-release-steps.md`](https://github.com/Colorado-Startups/brand/blob/main/governance/releases/02-release-steps.md) | Tagging, immutable release pipeline, consumer pulls |
 
