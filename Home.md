@@ -20,35 +20,33 @@ flowchart LR
 
 | Metric | State |
 |---|---|
-| Latest release | [**`v5.3.2`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.3.2) (`b6ec2ed`, signed tag `v5.3.2`, [run 48685490338](https://github.com/Colorado-Startups/brand/actions/runs/48685490338), Decision 134 `Guildalf` unification [`#271`](https://github.com/Colorado-Startups/brand/pull/271) + Decision 135 `Assistwen` [`#272`](https://github.com/Colorado-Startups/brand/pull/272), changelog [`#273`](https://github.com/Colorado-Startups/brand/pull/273)) |
-| Previous releases | [`v5.2.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.2.0) (`a5e35ee`, [PR #268](https://github.com/Colorado-Startups/brand/pull/268)), [`v5.1.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.1.0) (`7b35c7a`), [`v5.0.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0) (`862c358`), [`v5.0.0-rc.3`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.3) (`e3a4d60`), [`v5.0.0-rc.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.2) (`f30d325`, proof [`#251`](https://github.com/Colorado-Startups/brand/pull/251)) + Luma `og:image` `1200x630` live ([`#226`](https://github.com/Colorado-Startups/brand/issues/226) closed) |
-| Recent merges & closures | [`#275`](https://github.com/Colorado-Startups/brand/pull/275) (`Decision 136`, `Perkules`), [`#273`](https://github.com/Colorado-Startups/brand/pull/273) (`b6ec2ed`, `v5.3.2`), [`#271`](https://github.com/Colorado-Startups/brand/pull/271) (`c40e82a`, Decision 134), [`#272`](https://github.com/Colorado-Startups/brand/pull/272) (`9b22ec8`, Decision 135), [`#268`](https://github.com/Colorado-Startups/brand/pull/268) (`a5e35ee`, `v5.2.0`), [`#266`](https://github.com/Colorado-Startups/brand/pull/266) (Decision 132), [`#265`](https://github.com/Colorado-Startups/brand/pull/265) (`7b35c7a`, `v5.1.0`) |
-| Characters (`data/world.yaml`) | Claudius (`live`), Linken (`live`), Webseidon (`live`, `agents_page: true`), Guildalf (`live`, `agents_page: true`, unified keeper + project identity), Legallas (`agents_page: false`), Assistwen (`#269` pending portrait); `TRADEMARKS.md`: +Perkules (`#274` pending portrait) |
-| Shipped assets (`dist/`) | 380 files (`374` in `dist/brand.json`, including 6 region social cards and `guildalf.jpg`) |
+| Latest release | [**`v5.4.0`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.4.0) (`aaf67b6`, tag `v5.4.0`, Decision 135 `Assistwen` + Decision 136 `Perkules` cards [`#276`](https://github.com/Colorado-Startups/brand/pull/276), closing [`#269`](https://github.com/Colorado-Startups/brand/issues/269) & [`#274`](https://github.com/Colorado-Startups/brand/issues/274)) |
+| Previous releases | [`v5.3.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.3.2) (`b6ec2ed`), [`v5.2.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.2.0) (`a5e35ee`), [`v5.1.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.1.0) (`7b35c7a`), [`v5.0.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0) (`862c358`) + Luma `og:image` `1200x630` ([`#226`](https://github.com/Colorado-Startups/brand/issues/226) closed) |
+| Recent merges & closures | [`#276`](https://github.com/Colorado-Startups/brand/pull/276) (`aaf67b6`, `v5.4.0`, closes `#269`, `#274`), [`#275`](https://github.com/Colorado-Startups/brand/pull/275) (`Decision 136`, `Perkules`), [`#273`](https://github.com/Colorado-Startups/brand/pull/273) (`v5.3.2`), [`#271`](https://github.com/Colorado-Startups/brand/pull/271) (`Decision 134`), [`#272`](https://github.com/Colorado-Startups/brand/pull/272) (`Decision 135`) |
+| Characters (`data/world.yaml`) | Claudius (`live`), Linken (`live`), Webseidon (`live`, `agents_page: true`), Guildalf (`live`, `agents_page: true`), Assistwen (`live`, `agents_page: true`, `#269` closed), Perkules (`live`, `agents_page: true`, `#274` closed), Legallas (`agents_page: false`) |
+| Shipped assets (`dist/`) | 382 files (including 6 region social cards and `guildalf.jpg`, `assistwen.jpg`, `perkules.jpg`) |
 | Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) (0 rendered-audit findings, 2,385 colors, 5 editable links) |
 | Locked 6 regions | Photon Mountain · Fusion Canyon · Space Peak · Therma Mesa · Aero Plateau · Genome Basin |
 | Interactive assets | 11 Rive `.riv` scenes (native `replay`), 7 `.glb` 3D crests |
 | Spend | `$0` (free GitHub runners + Chrome + Starter tiers) |
 
-## 🚀 Next Session Pickup (`85 Done · 0 In Progress · 9 Todo` · Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) `0..8`)
+## 🚀 Next Session Pickup (`87 Done · 0 In Progress · 7 Todo` · Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5))
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  DONE["✅ v5.3.2 + Decisions 134-136 Shipped<br/>Guildalf · Assistwen · Perkules (#275)"] --> CONS["1. P1 Consumers on Latest<br/>C4 website · C5 coloradostartups-site"] --> W4["2. P2/P3 Finish<br/>#232 Clips · #149 Scan · #269/#274 Art · #92 · #248 · L0-L5"]
+  DONE["✅ v5.4.0 Shipped (#276)<br/>Assistwen + Perkules · #269/#274 Closed"] --> CONS["1. P1 Consumers on v5.4.0<br/>C4 website · C5 coloradostartups-site"] --> W4["2. P2/P3 Finish<br/>#232 Clips · #149 Scan · #92 · #248 · L0-L5"]
 ```
 
 | Pos | Priority | Issue / Card | Owner / Dependency | Next Concrete Action |
 |---:|---|---|---|---|
-| `0` | `P1` | `C4` (`coloradostartups.org`) | `website` (`#251` `v5.3.2` merged) | Pair remaining `v5.0.0` region clips (`#232`) and finish consumer checklist |
-| `1` | `P1` | `C5` (`coloradostartups-site`) | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Pull latest volunteer kit and `Consumers must` items |
-| `2` | `P2` | [`#232`](https://github.com/Colorado-Startups/brand/issues/232) Website brand clips | Paired with `C4` | Swap finished `v5.0.0` region clips on `coloradostartups.org` and verify live playback |
-| `3` | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | Unblocked by `v5.0.0` | Run plan section 15 final scan across every Brand Guide page and `dist/` asset (+ optional free Starter Figma Draft) |
-| `4` | `P2` | [`#269`](https://github.com/Colorado-Startups/brand/issues/269) Assistwen portrait | Unblocked by `#272` | Render and grade `dist/social/assistwen.jpg` + register `data/world.yaml` |
-| `5` | `P2` | [`#274`](https://github.com/Colorado-Startups/brand/issues/274) Perkules portrait | Unblocked by `#275` | Render and grade `dist/social/perkules.jpg` + register `data/world.yaml` |
-| `6` | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | Unblocked by `v5.0.0` | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
-| `7` | `P3` | [`#248`](https://github.com/Colorado-Startups/brand/issues/248) Therma Mesa art | Deferred post-`v5.0.0` (`$0` lane) | Paul confirmed `2026-12-09`: defer post-`v5.0.0` on `$0` render lane |
-| `8` | `P3` | `Design L0-L5 ascent SVG crest badges` | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Create Trailhead to 14er ascent SVG crest badge set (Decision 131) |
+| `0` | `P1` | `C4` (`coloradostartups.org`) | `website` (`#253` `v5.4.0`) | Verify live `/agents/` (`Assistwen` + `Perkules`) and `/regions/` clips (`#232`) |
+| `1` | `P1` | `C5` (`coloradostartups-site`) | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Pull latest `v5.4.0` assets and `Consumers must` items |
+| `2` | `P2` | [`#232`](https://github.com/Colorado-Startups/brand/issues/232) Website brand clips | Paired with `C4` | Verify live region video playback & track remaining 7 crest loops |
+| `3` | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | Unblocked by `v5.0.0` | Run plan section 15 final scan across every Brand Guide page and `dist/` asset |
+| `4` | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | Unblocked by `v5.0.0` | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
+| `5` | `P3` | [`#248`](https://github.com/Colorado-Startups/brand/issues/248) Therma Mesa art | Deferred post-`v5.0.0` (`$0` lane) | Optional `$0` render pass for Therma Mesa / Aero Plateau art |
+| `6` | `P3` | `Design L0-L5 ascent SVG crest badges` | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Create Trailhead to 14er ascent SVG crest badge set (Decision 131) |
 
 ## 🧩 Editable Templates (`#151` Done, Live in [`#templates`](https://colorado-startups.github.io/brand/#templates))
 
