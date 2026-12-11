@@ -30,23 +30,21 @@ flowchart LR
 | Interactive assets | 11 Rive `.riv` scenes (native `replay`), 7 `.glb` 3D crests |
 | Spend | `$0` (free GitHub runners + Chrome + Starter tiers) |
 
-## 🚀 Next Session Pickup (`87 Done · 0 In Progress · 7 Todo` · Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5))
+## 🚀 Next Session Pickup (`89 Done · 0 In Progress · 5 Todo` · Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5))
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  DONE["✅ v5.4.0 Shipped (#276)<br/>Assistwen + Perkules · #269/#274 Closed"] --> CONS["1. P1 Consumers on v5.4.0<br/>C4 website · C5 coloradostartups-site"] --> W4["2. P2/P3 Finish<br/>#232 Clips · #149 Scan · #92 · #248 · L0-L5"]
+  DONE["✅ v5.4.0 + C4 + #232 Live<br/>Assistwen + Perkules · Clips Verified"] --> CONS["1. P1 Consumers C5<br/>coloradostartups-site"] --> W4["2. P2/P3 Finish<br/>#149 Scan · #92 · #248 · L0-L5"]
 ```
 
 | Pos | Priority | Issue / Card | Owner / Dependency | Next Concrete Action |
 |---:|---|---|---|---|
-| `0` | `P1` | `C4` (`coloradostartups.org`) | `website` (`#253` `v5.4.0`) | Verify live `/agents/` (`Assistwen` + `Perkules`) and `/regions/` clips (`#232`) |
-| `1` | `P1` | `C5` (`coloradostartups-site`) | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Pull latest `v5.4.0` assets and `Consumers must` items |
-| `2` | `P2` | [`#232`](https://github.com/Colorado-Startups/brand/issues/232) Website brand clips | Paired with `C4` | Verify live region video playback & track remaining 7 crest loops |
-| `3` | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | Unblocked by `v5.0.0` | Run plan section 15 final scan across every Brand Guide page and `dist/` asset |
-| `4` | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | Unblocked by `v5.0.0` | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
-| `5` | `P3` | [`#248`](https://github.com/Colorado-Startups/brand/issues/248) Therma Mesa art | Deferred post-`v5.0.0` (`$0` lane) | Optional `$0` render pass for Therma Mesa / Aero Plateau art |
-| `6` | `P3` | `Design L0-L5 ascent SVG crest badges` | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Create Trailhead to 14er ascent SVG crest badge set (Decision 131) |
+| `0` | `P1` | `C5` (`coloradostartups-site`) | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Pull latest `v5.4.0` assets and `Consumers must` items |
+| `1` | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | Unblocked by `v5.0.0` | Run plan section 15 final scan across every Brand Guide page and `dist/` asset |
+| `2` | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | Unblocked by `v5.0.0` | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
+| `3` | `P3` | [`#248`](https://github.com/Colorado-Startups/brand/issues/248) Therma Mesa art | Deferred post-`v5.0.0` (`$0` lane) | Optional `$0` render pass for Therma Mesa / Aero Plateau art |
+| `4` | `P3` | `Design L0-L5 ascent SVG crest badges` | Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5) | Create Trailhead to 14er ascent SVG crest badge set (Decision 131) |
 
 ## 🧩 Editable Templates (`#151` Done, Live in [`#templates`](https://colorado-startups.github.io/brand/#templates))
 

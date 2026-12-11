@@ -3,7 +3,7 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  B1(["✅ beta.1<br/>cd5a0cc"]) --> RC1(["✅ rc.1<br/>ae89516"]) --> RC2(["✅ rc.2<br/>f30d325"]) --> RC3(["✅ rc.3<br/>e3a4d60"]) --> V5(["✅ v5.0.0<br/>862c358"]) --> V51(["✅ v5.1.0<br/>7b35c7a · Webseidon"]) --> V52(["✅ v5.2.0<br/>a5e35ee · Guildalf"]) --> V532(["✅ v5.3.2<br/>b6ec2ed · Unified Guildalf"]) --> V540(["✅ v5.4.0<br/>aaf67b6 · Assistwen + Perkules"]) --> W6["🔄 Wave 6+<br/>Live Verify · #232 Clips · $0"]
+  B1(["✅ beta.1<br/>cd5a0cc"]) --> RC1(["✅ rc.1<br/>ae89516"]) --> RC2(["✅ rc.2<br/>f30d325"]) --> RC3(["✅ rc.3<br/>e3a4d60"]) --> V5(["✅ v5.0.0<br/>862c358"]) --> V51(["✅ v5.1.0<br/>7b35c7a · Webseidon"]) --> V52(["✅ v5.2.0<br/>a5e35ee · Guildalf"]) --> V532(["✅ v5.3.2<br/>b6ec2ed · Unified Guildalf"]) --> V540(["✅ v5.4.0<br/>aaf67b6 · C4 + #232 Verified"]) --> W6["🔄 Next<br/>C5 · #149 · L0-L5 Badges"]
   classDef done fill:#ECFDF5,stroke:#059669,color:#065F46
   classDef next fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
   classDef todo fill:#F8FAFC,stroke:#64748B,color:#334155
