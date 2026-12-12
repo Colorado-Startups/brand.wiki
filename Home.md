@@ -4,10 +4,10 @@
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
   DATA["YAML & Tokens\ndata/ · tokens/"] --> TOOLS["Build & Gates\ntools/verify.sh"]
-  TOOLS --> DIST["380 Shipped Assets\ndist/ · brand.json"]
+  TOOLS --> DIST["384 Shipped Assets\ndist/ · brand.json"]
   DIST --> GUIDE["Live Brand Guide\ncolorado-startups.github.io/brand/"]
-  KITS --> SITES["6 Region & Org Sites<br/>.co network + /agents/ (7 Keepers)"]
-  KITS --> CAL["v5.5.0 Live<br/>Calendriel · Leaderbeard · Resourzeus"]
+  DIST --> KITS["Signed Releases\nv5.5.0 Live · #282..#288"]
+  KITS --> SITES["6 Region & Org Sites\n.co network + /agents/ (9 Keepers)"]
   classDef source fill:#F5F3FF,stroke:#7C3AED,color:#4C1D95
   classDef build fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
   classDef live fill:#ECFDF5,stroke:#059669,color:#065F46
@@ -23,25 +23,25 @@ flowchart LR
 | Latest release | [**`v5.5.0`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.5.0) (plus `main` `5212767`: [`#287`](https://github.com/Colorado-Startups/brand/pull/287) `Calendriel` card + [`#288`](https://github.com/Colorado-Startups/brand/pull/288) `Resourzeus` card; Decisions `137` to `139`: `Calendriel`, `Leaderbeard`, `Resourzeus`) |
 | Previous releases | [`v5.4.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.4.0) (`aaf67b6`), [`v5.3.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.3.2) (`b6ec2ed`), [`v5.2.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.2.0) (`a5e35ee`), [`v5.1.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.1.0) (`7b35c7a`), [`v5.0.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0) (`862c358`) |
 | Recent merges & closures | [`#288`](https://github.com/Colorado-Startups/brand/pull/288) (`Resourzeus` card), [`#287`](https://github.com/Colorado-Startups/brand/pull/287) (`Calendriel` card, closes `#280`), [`#286`](https://github.com/Colorado-Startups/brand/pull/286) (`Decision 139`), [`#284`](https://github.com/Colorado-Startups/brand/pull/284) (`Decision 138`), [`#282`](https://github.com/Colorado-Startups/brand/pull/282) (`Decision 137`, closes `#281`), [`#278`](https://github.com/Colorado-Startups/brand/pull/278) (`Legallas`) |
-| Characters (`data/world.yaml`) | Claudius, Linken, Webseidon, Guildalf, Assistwen, Perkules, Legallas, Calendriel, Leaderbeard, Resourzeus (`dist/social/*.jpg`) |
-| Shipped assets (`dist/`) | 382 files (including 6 region social cards and `guildalf.jpg`, `assistwen.jpg`, `perkules.jpg`) |
+| Characters (`data/world.yaml`) | Claudius (`live`), Linken (`live`), Webseidon (`live`, `agents_page: true`), Guildalf (`live`, `agents_page: true`), Assistwen (`live`, `agents_page: true`), Perkules (`live`, `agents_page: true`), Legallas (`live`, `agents_page: true`), Calendriel (`live`, `agents_page: true`, `#287`), Resourzeus (`live`, `agents_page: true`, `#288`), plus Leaderbeard/Ascendus/Venturus/Sponsorus registered (Decision 138) |
+| Shipped assets (`dist/`) | `384` files (including 6 region social cards, `guildalf.jpg`, `assistwen.jpg`, `perkules.jpg`, `calendriel.jpg`, `resourzeus.jpg`) |
 | Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) (0 rendered-audit findings, 2,385 colors, 5 editable links) |
 | Locked 6 regions | Photon Mountain · Fusion Canyon · Space Peak · Therma Mesa · Aero Plateau · Genome Basin |
 | Interactive assets | 11 Rive `.riv` scenes (native `replay`), 7 `.glb` 3D crests |
 | Spend | `$0` (free GitHub runners + Chrome + Starter tiers) |
 
-## 🚀 Next Session Pickup (`89 Done · 1 In Progress · 5 Todo` · Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5))
+## 🚀 Next Session Pickup (`Done: v5.5.0 + #282..#288` · Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5))
 
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  DONE["✅ v5.4.0 + #278 Merged<br/>Legallas agents_page: true"] --> REL["0. P1 Ship v5.5.0<br/>Immutable Release + Kits"] --> CONS["1. P1 Consumers C5<br/>coloradostartups-site"] --> W4["2. P2/P3 Finish<br/>#149 Scan · #92 · #248 · L0-L5"]
+  DONE["✅ v5.5.0 + #282..#288<br/>Calendriel · Leaderbeard · Resourzeus"] --> REL["0. P1 Next Release + C5<br/>coloradostartups-site"] --> W4["1. P2/P3 Finish<br/>#149 Scan · #92 · #248 · L0-L5"]
 ```
 
 | Pos | Priority | Issue / Card | Status | Next Concrete Action |
 |---:|---|---|---|---|
-| `0` | `P1` | `Tag next Brand release (> v5.5.0) for #287/#288 assets & consumer pulls` | `Todo` | Tag release when ready so consumers pull `calendriel.jpg`, `leaderbeard.jpg`, `resourzeus.jpg` via `brand.lock.json` (`#280`, `#281` already Done on `#5`) |
-| `1` | `P1` | `C5` (`coloradostartups-site`) | `Todo` | Pull latest `v5.5.0` assets and `Consumers must` items |
+| `0` | `P1` | `Tag next Brand release (> v5.5.0) for #287/#288 assets & consumer pulls` | `Todo` | Tag release when ready so consumers pull `calendriel.jpg`, `resourzeus.jpg` via `brand.lock.json` (`#280`, `#281`, `#285` closed) |
+| `1` | `P1` | `C5` (`coloradostartups-site`) | `Todo` | Pull `v5.5.0` / next release assets and `Consumers must` items |
 | `2` | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | `Todo` | Run plan section 15 final scan across every Brand Guide page and `dist/` asset |
 | `3` | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | `Todo` | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
 | `4` | `P3` | [`#248`](https://github.com/Colorado-Startups/brand/issues/248) Therma Mesa art | `Todo` | Optional `$0` render pass for Therma Mesa / Aero Plateau art |
@@ -74,9 +74,9 @@ flowchart LR
 | Document | Purpose |
 |---|---|
 | [`CLAUDE.md`](https://github.com/Colorado-Startups/brand/blob/main/CLAUDE.md) | Repo rules, precedence, verify command, PR workflow |
-| [`decisions.md`](https://github.com/Colorado-Startups/brand/blob/main/decisions.md) | Locked brand calls (decisions 1 to 136) |
+| [`decisions.md`](https://github.com/Colorado-Startups/brand/blob/main/decisions.md) | Locked brand calls (decisions 1 to 139) |
 | [`CHANGELOG.md`](https://github.com/Colorado-Startups/brand/blob/main/CHANGELOG.md) | Release notes and `Consumers must` checklists |
-| [`dist/README.md`](https://github.com/Colorado-Startups/brand/blob/main/dist/README.md) | Index of shipped assets (`380` files currently in `dist/`) |
+| [`dist/README.md`](https://github.com/Colorado-Startups/brand/blob/main/dist/README.md) | Index of shipped assets (`384` files currently in `dist/`) |
 | [`LICENSING.md`](https://github.com/Colorado-Startups/brand/blob/main/LICENSING.md) | CC0 1.0 marks, CC BY 3.0/2.0 art, Rive & Meshy terms |
 | [`governance/releases/02-release-steps.md`](https://github.com/Colorado-Startups/brand/blob/main/governance/releases/02-release-steps.md) | Tagging, immutable release pipeline, consumer pulls |
 
