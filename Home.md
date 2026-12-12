@@ -6,8 +6,8 @@ flowchart LR
   DATA["YAML & Tokens\ndata/ · tokens/"] --> TOOLS["Build & Gates\ntools/verify.sh"]
   TOOLS --> DIST["380 Shipped Assets\ndist/ · brand.json"]
   DIST --> GUIDE["Live Brand Guide\ncolorado-startups.github.io/brand/"]
-  DIST --> KITS["Signed Releases<br/>v5.4.0 Live · #278 -> v5.5.0"]
   KITS --> SITES["6 Region & Org Sites<br/>.co network + /agents/ (7 Keepers)"]
+  KITS --> CAL["v5.5.0 Live<br/>Calendriel · Leaderbeard · Resourzeus"]
   classDef source fill:#F5F3FF,stroke:#7C3AED,color:#4C1D95
   classDef build fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
   classDef live fill:#ECFDF5,stroke:#059669,color:#065F46
@@ -20,10 +20,10 @@ flowchart LR
 
 | Metric | State |
 |---|---|
-| Latest release | [**`v5.4.0`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.4.0) (`aaf67b6`, tag `v5.4.0`, Decision 135 `Assistwen` + Decision 136 `Perkules` cards [`#276`](https://github.com/Colorado-Startups/brand/pull/276), closing [`#269`](https://github.com/Colorado-Startups/brand/issues/269) & [`#274`](https://github.com/Colorado-Startups/brand/issues/274)); [`PR #278`](https://github.com/Colorado-Startups/brand/pull/278) merged on `main` (`Legallas` `agents_page: true`), queued for `v5.5.0` |
-| Previous releases | [`v5.3.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.3.2) (`b6ec2ed`), [`v5.2.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.2.0) (`a5e35ee`), [`v5.1.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.1.0) (`7b35c7a`), [`v5.0.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0) (`862c358`) + Luma `og:image` `1200x630` ([`#226`](https://github.com/Colorado-Startups/brand/issues/226) closed) |
-| Recent merges & closures | [`#278`](https://github.com/Colorado-Startups/brand/pull/278) (`Legallas` `agents_page: true`), [`#276`](https://github.com/Colorado-Startups/brand/pull/276) (`aaf67b6`, `v5.4.0`, closes `#269`, `#274`), [`#275`](https://github.com/Colorado-Startups/brand/pull/275) (`Decision 136`, `Perkules`), [`#273`](https://github.com/Colorado-Startups/brand/pull/273) (`v5.3.2`), [`#271`](https://github.com/Colorado-Startups/brand/pull/271) (`Decision 134`), [`#272`](https://github.com/Colorado-Startups/brand/pull/272) (`Decision 135`) |
-| Characters (`data/world.yaml`) | Claudius (`live`), Linken (`live`), Webseidon (`live`, `agents_page: true`), Guildalf (`live`, `agents_page: true`), Assistwen (`live`, `agents_page: true`, `#269` closed), Perkules (`live`, `agents_page: true`, `#274` closed), Legallas (`live`, `agents_page: true` via `#278`) |
+| Latest release | [**`v5.5.0`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.5.0) (plus `main` `5212767`: [`#287`](https://github.com/Colorado-Startups/brand/pull/287) `Calendriel` card + [`#288`](https://github.com/Colorado-Startups/brand/pull/288) `Resourzeus` card; Decisions `137` to `139`: `Calendriel`, `Leaderbeard`, `Resourzeus`) |
+| Previous releases | [`v5.4.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.4.0) (`aaf67b6`), [`v5.3.2`](https://github.com/Colorado-Startups/brand/releases/tag/v5.3.2) (`b6ec2ed`), [`v5.2.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.2.0) (`a5e35ee`), [`v5.1.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.1.0) (`7b35c7a`), [`v5.0.0`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0) (`862c358`) |
+| Recent merges & closures | [`#288`](https://github.com/Colorado-Startups/brand/pull/288) (`Resourzeus` card), [`#287`](https://github.com/Colorado-Startups/brand/pull/287) (`Calendriel` card, closes `#280`), [`#286`](https://github.com/Colorado-Startups/brand/pull/286) (`Decision 139`), [`#284`](https://github.com/Colorado-Startups/brand/pull/284) (`Decision 138`), [`#282`](https://github.com/Colorado-Startups/brand/pull/282) (`Decision 137`, closes `#281`), [`#278`](https://github.com/Colorado-Startups/brand/pull/278) (`Legallas`) |
+| Characters (`data/world.yaml`) | Claudius, Linken, Webseidon, Guildalf, Assistwen, Perkules, Legallas, Calendriel, Leaderbeard, Resourzeus (`dist/social/*.jpg`) |
 | Shipped assets (`dist/`) | 382 files (including 6 region social cards and `guildalf.jpg`, `assistwen.jpg`, `perkules.jpg`) |
 | Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) (0 rendered-audit findings, 2,385 colors, 5 editable links) |
 | Locked 6 regions | Photon Mountain · Fusion Canyon · Space Peak · Therma Mesa · Aero Plateau · Genome Basin |
@@ -40,7 +40,7 @@ flowchart LR
 
 | Pos | Priority | Issue / Card | Status | Next Concrete Action |
 |---:|---|---|---|---|
-| `0` | `P1` | `Enable Legallas on /agents/ (PR #278 merged) and ship v5.5.0 release` | `In Progress` | Update `CHANGELOG.md` and tag immutable `v5.5.0` release so `website` lists all 7 keepers on `/agents/` |
+| `0` | `P1` | `Tag next Brand release (> v5.5.0) for #287/#288 assets & consumer pulls` | `Todo` | Tag release when ready so consumers pull `calendriel.jpg`, `leaderbeard.jpg`, `resourzeus.jpg` via `brand.lock.json` (`#280`, `#281` already Done on `#5`) |
 | `1` | `P1` | `C5` (`coloradostartups-site`) | `Todo` | Pull latest `v5.5.0` assets and `Consumers must` items |
 | `2` | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | `Todo` | Run plan section 15 final scan across every Brand Guide page and `dist/` asset |
 | `3` | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | `Todo` | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
@@ -80,10 +80,13 @@ flowchart LR
 | [`LICENSING.md`](https://github.com/Colorado-Startups/brand/blob/main/LICENSING.md) | CC0 1.0 marks, CC BY 3.0/2.0 art, Rive & Meshy terms |
 | [`governance/releases/02-release-steps.md`](https://github.com/Colorado-Startups/brand/blob/main/governance/releases/02-release-steps.md) | Tagging, immutable release pipeline, consumer pulls |
 
-## 🔄 Latest Decisions (`brand#264` to `brand#275`)
+## 🔄 Latest Decisions (`brand#275` to `brand#288`)
 
 | Decision | Commit / PR | Summary | Board |
 | --- | --- | --- | --- |
+| Decision 139 | [`brand#286`](https://github.com/Colorado-Startups/brand/pull/286) (`ff5c703`), [`brand#288`](https://github.com/Colorado-Startups/brand/pull/288) (`5212767`) | Names public Resources Hub & paid app `Resourzeus` / `Resourzeus App` and renders navy-point graded card `dist/social/resourzeus.jpg` | [`Project #5`](https://github.com/orgs/Colorado-Startups/projects/5) |
+| Decision 138 | [`brand#284`](https://github.com/Colorado-Startups/brand/pull/284) (`844ed9c`) | Registers `Leaderbeard` and `Ascendus`, `Venturus`, `Sponsorus` keepers | [`Project #5`](https://github.com/orgs/Colorado-Startups/projects/5) |
+| Decision 137 | [`brand#282`](https://github.com/Colorado-Startups/brand/pull/282) (`81ae801`), [`brand#287`](https://github.com/Colorado-Startups/brand/pull/287) (`68654dd`) | Names `Calendriel` (`Calendar` + `Galadriel`, keeping `/mcp/eventus` compatibility alias), registers `TRADEMARKS.md`, closes `#280` & `#281`, renders `dist/social/calendriel.jpg` | [`Project #5`](https://github.com/orgs/Colorado-Startups/projects/5) |
 | Decision 136 | [`brand#275`](https://github.com/Colorado-Startups/brand/pull/275) (`961d766`), [`brand#274`](https://github.com/Colorado-Startups/brand/issues/274) | Names public 3-ecosystem Perks Hub `Perkules` (`Colorado-Startups/perkules`) and `$99` companion `Perkules App` (`org.coloradostartups.perkulesapp`), keeping `Perkus` as Colorado Startups Keeper on `/perks/` | [`Project #5`](https://github.com/orgs/Colorado-Startups/projects/5) |
 | Decision 135 | [`brand#272`](https://github.com/Colorado-Startups/brand/pull/272) (`9b22ec8`) | Supersedes Decision 133: rename `Mailadriel` / `Mailadriel App` to `Assistwen` / `Assistwen App` (`org.coloradostartups.assistwenapp`), update `#269` for `dist/social/assistwen.jpg` | [`Project #5`](https://github.com/orgs/Colorado-Startups/projects/5) |
 | Decision 134 | [`brand#271`](https://github.com/Colorado-Startups/brand/pull/271) (`c40e82a`) | Unifies community AI keeper display identity (`Communitas`) under `Guildalf` at `$0` spend while keeping internal `id: communitas` and existing portraits intact | [`Project #5`](https://github.com/orgs/Colorado-Startups/projects/5) |
