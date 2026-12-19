@@ -39,8 +39,8 @@ flowchart LR
 | **Photon Mountain** | `92 sq mi` (`0.97x`) · `9` roads | `photonmountain.co` | Flatirons · Boulder, Golden, Arvada, Denver (West) | Aspen Gold (`#FFD100`) |
 | **Fusion Canyon** | `98 sq mi` (`1.03x`) · `8` roads | `fusioncanyon.co` | Poudre Canyon · Fort Collins, Loveland, Windsor, Greeley | Alpenglow (`#FF9B5A`) |
 | **Space Peak** | `93 sq mi` (`0.98x`) · `5` roads | `spacepeak.co` | Pikes Peak · Colorado Springs, Fountain | Columbine (`#B296FF`) |
-| **Therma Caldera** | `98 sq mi` (`1.03x`) · `8` roads | `thermacaldera.co` (pending; `thermamesa.co` live) | Florida Mesa & San Juan Basin · Durango, Bayfield, Ignacio | Meadow (`#75E07C`) |
-| **Helios Mesa** | `86 sq mi` (`0.91x`) · `11` roads | `heliosmesa.co` (pending) | Grand Valley · Grand Junction, Fruita, Palisade (`Mack`, `Whitewater` loop endpoints) | Bluebird (`#71BFFF`) |
+| **Therma Caldera** | `98 sq mi` (`1.03x`) · `8` roads | `thermacaldera.co` (`thermamesa.co` 301) | Florida Mesa & San Juan Basin · Durango, Bayfield, Ignacio | Meadow (`#75E07C`) |
+| **Helios Mesa** | `86 sq mi` (`0.91x`) · `11` roads | `heliosmesa.co` | Grand Valley · Grand Junction, Fruita, Palisade (`Mack`, `Whitewater` loop endpoints) | Bluebird (`#71BFFF`) |
 | **Aero Plateau** | `98 sq mi` (`1.03x`) · `4` roads | `aeroplateau.co` | Colorado High Plains · Centennial, Lone Tree, Greenwood Village | Red Rocks (`#FD7276`) |
 | **Genome Basin** | `95 sq mi` (`1.00x`) · `8` roads | `genomebasin.co` | Denver Basin · Aurora, Glendale, Cherry Hills Village, Denver (East/South) | Hanging Lake (`#14DFE0`) |
 
