@@ -64,3 +64,14 @@ flowchart LR
 | [`CHANGELOG.md`](https://github.com/Colorado-Startups/brand/blob/main/CHANGELOG.md) | Release notes and `Consumers must` checklists |
 | [`dist/README.md`](https://github.com/Colorado-Startups/brand/blob/main/dist/README.md) | Index of shipped assets in `dist/` |
 | [`LICENSING.md`](https://github.com/Colorado-Startups/brand/blob/main/LICENSING.md) | CC0 1.0 marks, CC BY 3.0/2.0 art, Rive & Meshy terms |
+
+## Canonical Character Art (Brand Decision 141)
+
+Single source of truth for all character visuals (2026-12-22): `Colorado-Startups/brand` owns wide social cards (`dist/social/*.jpg`), keeper stills (`dist/website/*.png`), and Rive scenes (`dist/rive/*`); `Colorado-Startups/character-kit` owns `512x512` and `1024x1024` gold-octagon avatars plus `avatars/manifest.json` SHA-256 digests; downstream consumers (`website`, `colympus`, `colympus-app`, and all 10 character OSS and Store repos) sync only from those two upstream repos.
+
+| Character | Reconciled Canonical Look | Upstream Source |
+| --- | --- | --- |
+| **Linken** | Hand-painted cobalt-tunic elf scout (replaces green-hat gnome and 3D render) | `dist/social/link.jpg` + `character-kit/avatars/linken-*.png` |
+| **Guildalf** | Mountain wizard with slate-grey hat and lantern staff (replaces Communitas keeper still; `.riv` tracked in [`brand#300`](https://github.com/Colorado-Startups/brand/issues/300)) | `dist/social/guildalf.jpg` + `dist/website/communitas*.png` + `character-kit/avatars/guildalf-*.png` |
+| **Resourzeus** | Armored alpine atlas keeper with glowing lightning staff | `dist/social/resourzeus.jpg` + `character-kit/avatars/resourzeus-*.png` |
+| **Leaderbeard** | Braided red-beard mountain blacksmith with golden trophy (closes Decision 138 deferral) | `dist/social/leaderbeard.jpg` + `character-kit/avatars/leaderbeard-*.png` |
