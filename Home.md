@@ -15,6 +15,7 @@ flowchart LR
 | Metric | State |
 |---|---|
 | Latest region decisions | Decision 140 (`brand#294`, `951245d3`): renamed `Therma Mesa` to `Therma Caldera`, added `Helios Mesa` (Bluebird `#71BFFF`), moved `Space Peak` to Columbine (`#B296FF`). Decision 106 retired (`brand#296`, `20cf44b9`). |
+| `main` head | `42bf872` (`brand#293` Actions group bump, `brand#298` `ltx-space` `transformers==5.25.0`, `0` open PRs; Decisions `137` to `142` ready to tag `v5.6.0`) |
 | Previous release | [**`v5.5.0`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.5.0) (preceded by `v5.4.0` to `v5.0.0`) |
 | Characters (`data/world.yaml`) | 10 active: Linken, Legallas, Webseidon, Guildalf, Assistwen, Perkules, Calendriel, Resourzeus, Leaderbeard, Gameia (`Claudius` retired, transferred to `SoulCraft-Org/tekton`, Decision 142) |
 | Keepers (`data/world.yaml`) | 9 active: Guildalf (`communitas`), Resourcus, Publicus, Ascendus, Venturus, Sponsorus, Mentorus, Eventus, Perkus (Decision 142) |
@@ -26,8 +27,8 @@ flowchart LR
 
 | Pos | Priority | Issue / Card | Status | Next Concrete Action |
 |---:|---|---|---|---|
-| `0` | `P1` | `Tag next Brand release (> v5.5.0)` | `Todo` | Tag release for `#287`/`#288` + Decision 140 assets so consumers pull via `brand.lock.json` |
-| `1` | `P1` | `C5` (`coloradostartups-site`) | `Todo` | Pull next release assets and `Consumers must` items |
+| `0` | `P1` | `Release v5.6.0` (`42bf872`) | `Todo` | Add `CHANGELOG.md` entry, push signed `v5.6.0` tag (Decisions `137` to `142`), and verify `brand-kit`/`organizer-kit`/`press-kit` SHA-256 sums |
+| `1` | `P1` | [`#300`](https://github.com/Colorado-Startups/brand/issues/300) `keeper-communitas.riv` | `Todo` | Run `rive login` once, publish compiled Guildalf `.riv`, bump `website/brand.lock.json`, and re-enable overlay |
 | `2` | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | `Todo` | Run plan section 15 final scan across every Brand Guide page and `dist/` asset |
 | `3` | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | `Todo` | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
 | `4` | `P3` | [`#295`](https://github.com/Colorado-Startups/brand/issues/295) Custom region art (consolidates `#248`) | `Todo` | Optional `$0` render pass: Helios Mesa solar falcon crest, Therma Caldera geothermal painting, Aero Plateau aviation painting |

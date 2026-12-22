@@ -3,7 +3,7 @@
 ```mermaid
 %%{init: {"theme":"base","themeVariables":{"primaryColor":"#EBF5FE","primaryTextColor":"#001970","primaryBorderColor":"#001970","lineColor":"#001970","textColor":"#001970"}}}%%
 flowchart LR
-  B1(["✅ beta.1<br/>cd5a0cc"]) --> RC1(["✅ rc.1<br/>ae89516"]) --> RC2(["✅ rc.2<br/>f30d325"]) --> RC3(["✅ rc.3<br/>e3a4d60"]) --> V5(["✅ v5.0.0<br/>862c358"]) --> V51(["✅ v5.1.0<br/>7b35c7a · Webseidon"]) --> V52(["✅ v5.2.0<br/>a5e35ee · Guildalf"]) --> V532(["✅ v5.3.2<br/>b6ec2ed · Unified Guildalf"]) --> V540(["✅ v5.4.0<br/>aaf67b6 · C4 + #232 Verified"]) --> V550(["✅ v5.5.0<br/>Legallas /agents/"]) --> NEXT["🔄 main 5212767<br/>Calendriel + Leaderbeard + Resourzeus"]
+  B1(["✅ beta.1<br/>cd5a0cc"]) --> RC1(["✅ rc.1<br/>ae89516"]) --> RC2(["✅ rc.2<br/>f30d325"]) --> RC3(["✅ rc.3<br/>e3a4d60"]) --> V5(["✅ v5.0.0<br/>862c358"]) --> V51(["✅ v5.1.0<br/>7b35c7a · Webseidon"]) --> V52(["✅ v5.2.0<br/>a5e35ee · Guildalf"]) --> V532(["✅ v5.3.2<br/>b6ec2ed · Unified Guildalf"]) --> V540(["✅ v5.4.0<br/>aaf67b6 · C4 + #232 Verified"]) --> V550(["✅ v5.5.0<br/>Legallas /agents/"]) --> NEXT["🔄 main 42bf872<br/>Decisions 137-142 · Ready for v5.6.0"]
   classDef done fill:#ECFDF5,stroke:#059669,color:#065F46
   classDef next fill:#EFF6FF,stroke:#2563EB,color:#1E3A8A
   classDef todo fill:#F8FAFC,stroke:#64748B,color:#334155
@@ -15,7 +15,7 @@ flowchart LR
 
 | Tag | Commit | Tag Object | Assets Verified | Notes |
 |---|---|---|---|---|
-| `main` (`5212767`) | Head | `#282` to `#288` merged | Pending tag | Decisions `137` to `139`: `Calendriel`, `Leaderbeard`, `Resourzeus`, and graded social cards (`#287`, `#288`) |
+| `main` (`42bf872`) | Head | `#282` to `#302`, `#293`, `#298` merged | Ready to tag `v5.6.0` | Decisions `137` to `142`: `Helios Mesa`, `Therma Caldera`, `Calendriel`, `Leaderbeard`, `Resourzeus`, `Gameia`, `9` keepers, `Claudius` retired, Dependabot clean |
 | [**`v5.5.0`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.5.0) | `#279` (`79b9048`) | Tagged release | `brand-kit.zip` (`125,210,686` B), `organizer-kit.zip` (`73,352,801` B), `press-kit.zip` (`41,041,930` B), `SHA256SUMS` (`244` B) | Enables `Legallas` (`agents_page: true`, `7/7` keepers for `/agents/`), rebuilds `dist/brand.json` |
 | [**`v5.4.0`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.4.0) | `aaf67b6` | Tag `v5.4.0` | `brand-kit.zip` (`125,210,736` B, `a064554c...`), `organizer-kit.zip` (`73,352,801` B, `ff1f8270...`), `press-kit.zip` (`41,041,930` B, `3587ce2f...`), `SHA256SUMS` (`244` B) | Stable `Latest` immutable release ([`#276`](https://github.com/Colorado-Startups/brand/pull/276), closes [`#269`](https://github.com/Colorado-Startups/brand/issues/269) & [`#274`](https://github.com/Colorado-Startups/brand/issues/274)): `Assistwen` & `Perkules` cards rendered (`dist/social/assistwen.jpg`, `dist/social/perkules.jpg`, `agents_page: true`) |
 | [**`v5.3.2`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.3.2) | `b6ec2ed` | Signed SSH tag (`verified: true`) | `brand-kit.zip` (`124,785,551` B, `e38b9e5c...`), `organizer-kit.zip` (`73,352,801` B, `cb61e167...`), `press-kit.zip` (`41,041,930` B, `1ff667f1...`), `SHA256SUMS` (`244` B) | Decision 134 (`#271`, `Guildalf` display unification at `$0` spend) & Decision 135 (`#272`, `Assistwen` rename) |
