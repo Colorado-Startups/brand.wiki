@@ -29,6 +29,8 @@ flowchart LR
 
 ## 🔄 Consumer Pull Steps (`v5.6.0` Latest)
 
-1. Bump `brand.lock.json` to `v5.6.0` (`384aa58`).
+1. Bump `brand.lock.json` to `v5.6.0` (`384aa58`; `website` pinned in [`website#402`](https://github.com/Colorado-Startups/website/pull/402), then synced `ce98575` compiled Guildalf `keeper-communitas.riv` in [`website#409`](https://github.com/Colorado-Startups/website/pull/409)).
 2. Pull assets via `scripts/brand/pull.mjs` and verify every SHA-256 against `dist/brand.json` (`408` downloads).
 3. Apply all `Consumer migration notes` from [`CHANGELOG.md`](https://github.com/Colorado-Startups/brand/blob/main/CHANGELOG.md): replace the `36` renamed `therma-mesa` `dist/` paths with `therma-caldera`, move Space Peak's map fill from `bluebird.glow` to `columbine.glow` (`#B296FF`), and remove `Claudius` from active Brand character listings.
+
+*Post-`v5.6.0` `main` (`b14efa1`) also includes `U42` `#149` final scan + `process.html` favicon fix ([`#304`](https://github.com/Colorado-Startups/brand/pull/304)), unified `AGENTS.md` + Decision 22 ([`#305`](https://github.com/Colorado-Startups/brand/pull/305)), and compiled Guildalf `keeper-communitas.riv` ([`#306`](https://github.com/Colorado-Startups/brand/pull/306), closing [`#300`](https://github.com/Colorado-Startups/brand/issues/300)).*
