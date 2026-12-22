@@ -27,7 +27,7 @@ flowchart LR
 
 | Pos | Priority | Issue / Card | Status | Next Concrete Action |
 |---:|---|---|---|---|
-| `0` | `P1` | [`#300`](https://github.com/Colorado-Startups/brand/issues/300) `keeper-communitas.riv` | `Todo` | Run `rive login` once, publish compiled Guildalf `.riv`, bump `website/brand.lock.json`, and re-enable overlay |
+| `0` | `P1` | [`#300`](https://github.com/Colorado-Startups/brand/issues/300) `keeper-communitas.riv` | `Done` | Closed via [`#306`](https://github.com/Colorado-Startups/brand/pull/306) (`ce98575`) and [`website#409`](https://github.com/Colorado-Startups/website/pull/409) (`4b11d96`); 3/3 home Rive keeper overlays live |
 | `1` | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | `Todo` | Run plan section 15 final scan across every Brand Guide page and `dist/` asset |
 | `2` | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | `Todo` | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
 | `3` | `P3` | [`#295`](https://github.com/Colorado-Startups/brand/issues/295) Custom region art (consolidates `#248`) | `Todo` | Optional `$0` render pass: Helios Mesa solar falcon crest, Therma Caldera geothermal painting, Aero Plateau aviation painting |
@@ -73,6 +73,6 @@ Single source of truth for all character visuals (2026-12-22): `Colorado-Startup
 | Character | Reconciled Canonical Look | Upstream Source |
 | --- | --- | --- |
 | **Linken** | Hand-painted cobalt-tunic elf scout (replaces green-hat gnome and 3D render) | `dist/social/link.jpg` + `character-kit/avatars/linken-*.png` |
-| **Guildalf** | Mountain wizard with slate-grey hat and lantern staff (replaces Communitas keeper still; `.riv` tracked in [`brand#300`](https://github.com/Colorado-Startups/brand/issues/300)) | `dist/social/guildalf.jpg` + `dist/website/communitas*.png` + `character-kit/avatars/guildalf-*.png` |
+| **Guildalf** | Mountain wizard with slate-grey hat and lantern staff (replaces Communitas keeper still; compiled `.riv` published in [`brand#306`](https://github.com/Colorado-Startups/brand/pull/306) closing [`brand#300`](https://github.com/Colorado-Startups/brand/issues/300)) | `dist/social/guildalf.jpg` + `dist/website/communitas*.png` + `dist/rive/keeper-communitas.riv` + `character-kit/avatars/guildalf-*.png` |
 | **Resourzeus** | Armored alpine atlas keeper with glowing lightning staff | `dist/social/resourzeus.jpg` + `character-kit/avatars/resourzeus-*.png` |
 | **Leaderbeard** | Braided red-beard mountain blacksmith with golden trophy (closes Decision 138 deferral) | `dist/social/leaderbeard.jpg` + `character-kit/avatars/leaderbeard-*.png` |
