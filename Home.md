@@ -16,7 +16,8 @@ flowchart LR
 |---|---|
 | Latest region decisions | Decision 140 (`brand#294`, `951245d3`): renamed `Therma Mesa` to `Therma Caldera`, added `Helios Mesa` (Bluebird `#71BFFF`), moved `Space Peak` to Columbine (`#B296FF`). Decision 106 retired (`brand#296`, `20cf44b9`). |
 | Previous release | [**`v5.5.0`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.5.0) (preceded by `v5.4.0` to `v5.0.0`) |
-| Characters (`data/world.yaml`) | Claudius, Linken, Webseidon, Guildalf, Assistwen, Perkules, Legallas, Calendriel, Resourzeus, plus Leaderbeard/Ascendus/Venturus/Sponsorus |
+| Characters (`data/world.yaml`) | 10 active: Linken, Legallas, Webseidon, Guildalf, Assistwen, Perkules, Calendriel, Resourzeus, Leaderbeard, Gameia (`Claudius` retired, transferred to `SoulCraft-Org/tekton`, Decision 142) |
+| Keepers (`data/world.yaml`) | 9 active: Guildalf (`communitas`), Resourcus, Publicus, Ascendus, Venturus, Sponsorus, Mentorus, Eventus, Perkus (Decision 142) |
 | Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) |
 | Locked 7 regions | Photon Mountain · Fusion Canyon · Space Peak · Therma Caldera · Helios Mesa · Aero Plateau · Genome Basin |
 | Spend | `$0` (free GitHub runners + Chrome + Starter tiers) |
