@@ -28,10 +28,10 @@ flowchart LR
 | [`v5.0.0-rc.1`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-rc.1) | `ae89516` | `b90e193` (`true valid`) | 4 kit assets (`shasum -a 256 -c` OK) | Gate RC media, first `release.yml` publish (decision 122) |
 | [`v5.0.0-beta.1`](https://github.com/Colorado-Startups/brand/releases/tag/v5.0.0-beta.1) | `cd5a0cc` | `840ec54` (`true valid`) | None (pre-`release.yml` immutable release) | Gate B1 crests & templates |
 
-## 🔄 Consumer Pull Steps (`v5.6.0` Latest)
+## 🔄 Consumer Pull Steps (`v5.6.1` Latest)
 
-1. Bump `brand.lock.json` to `v5.6.0` (`384aa58`; `website` pinned in [`website#402`](https://github.com/Colorado-Startups/website/pull/402), then synced `ce98575` compiled Guildalf `keeper-communitas.riv` in [`website#409`](https://github.com/Colorado-Startups/website/pull/409)).
+1. Bump `brand.lock.json` to signed tag `v5.6.1` (`dd744bc`, tag object `9cd8eb42`; `website` re-pinned `134` files in [`website#417`](https://github.com/Colorado-Startups/website/pull/417) `6002669f`).
 2. Pull assets via `scripts/brand/pull.mjs` and verify every SHA-256 against `dist/brand.json` (`408` downloads).
-3. Apply all `Consumer migration notes` from [`CHANGELOG.md`](https://github.com/Colorado-Startups/brand/blob/main/CHANGELOG.md): replace the `36` renamed `therma-mesa` `dist/` paths with `therma-caldera`, move Space Peak's map fill from `bluebird.glow` to `columbine.glow` (`#B296FF`), and remove `Claudius` from active Brand character listings.
+3. Consumers upgrading from `v5.5.0` should also apply `v5.6.0` migration notes from [`CHANGELOG.md`](https://github.com/Colorado-Startups/brand/blob/main/CHANGELOG.md): replace the `36` renamed `therma-mesa` `dist/` paths with `therma-caldera`, move Space Peak's map fill from `bluebird.glow` to `columbine.glow` (`#B296FF`), and remove `Claudius` from active Brand character listings.
 
-*Post-`v5.6.0` `main` (`b14efa1`) also includes `U42` `#149` final scan + `process.html` favicon fix ([`#304`](https://github.com/Colorado-Startups/brand/pull/304)), unified `AGENTS.md` + Decision 22 ([`#305`](https://github.com/Colorado-Startups/brand/pull/305)), and compiled Guildalf `keeper-communitas.riv` ([`#306`](https://github.com/Colorado-Startups/brand/pull/306), closing [`#300`](https://github.com/Colorado-Startups/brand/issues/300)).*
+*`v5.6.1` bundles `#304` (`U42` `#149` final scan + `process.html` `/brand/favicon.ico`), `#305` (unified `AGENTS.md` + Decision 22), `#306` (compiled Guildalf `keeper-communitas.riv`, closing `#300`), `#307` (`transformers==5.25.0`, clearing Dependabot alert `#2`), and `#309` (changelog).*
