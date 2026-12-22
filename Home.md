@@ -15,7 +15,7 @@ flowchart LR
 | Metric | State |
 |---|---|
 | Latest region decisions | Decision 140 (`brand#294`, `951245d3`): renamed `Therma Mesa` to `Therma Caldera`, added `Helios Mesa` (Bluebird `#71BFFF`), moved `Space Peak` to Columbine (`#B296FF`). Decision 106 retired (`brand#296`, `20cf44b9`). |
-| `main` head | `384aa58` (`brand#303`, `0` open PRs; signed `v5.6.0` tagged and published) |
+| `main` head | `b14efa1` (`brand#305`, `0` open PRs; signed `v5.6.0` tagged at `384aa58`, followed by `#304` U42 scan, `#306` Guildalf `.riv`, `#305` rules cleanup) |
 | Latest release | [**`v5.6.0`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.6.0) (immutable, SSH-signed, Decisions `137` to `142`, `413` `dist/` files, `408` downloads, kits + `SHA256SUMS` verified; preceded by `v5.5.0` to `v5.0.0`) |
 | Characters (`data/world.yaml`) | 10 active: Linken, Legallas, Webseidon, Guildalf, Assistwen, Perkules, Calendriel, Resourzeus, Leaderbeard, Gameia (`Claudius` retired, transferred to `SoulCraft-Org/tekton`, Decision 142) |
 | Keepers (`data/world.yaml`) | 9 active: Guildalf (`communitas`), Resourcus, Publicus, Ascendus, Venturus, Sponsorus, Mentorus, Eventus, Perkus (Decision 142) |
@@ -27,11 +27,9 @@ flowchart LR
 
 | Pos | Priority | Issue / Card | Status | Next Concrete Action |
 |---:|---|---|---|---|
-| `0` | `P1` | [`#300`](https://github.com/Colorado-Startups/brand/issues/300) `keeper-communitas.riv` | `Done` | Closed via [`#306`](https://github.com/Colorado-Startups/brand/pull/306) (`ce98575`) and [`website#409`](https://github.com/Colorado-Startups/website/pull/409) (`4b11d96`); 3/3 home Rive keeper overlays live |
-| `1` | `P2` | [`#149`](https://github.com/Colorado-Startups/brand/issues/149) Final scan (`U42`) | `Todo` | Run plan section 15 final scan across every Brand Guide page and `dist/` asset |
-| `2` | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | `Todo` | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
-| `3` | `P3` | [`#295`](https://github.com/Colorado-Startups/brand/issues/295) Custom region art (consolidates `#248`) | `Todo` | Optional `$0` render pass: Helios Mesa solar falcon crest, Therma Caldera geothermal painting, Aero Plateau aviation painting |
-| `4` | `P3` | `Design L0-L5 ascent SVG crest badges` | `Todo` | Create Trailhead to 14er ascent SVG crest badge set (Decision 131) |
+| `0` | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | `Todo` | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
+| `1` | `P3` | [`#295`](https://github.com/Colorado-Startups/brand/issues/295) Custom region art (consolidates `#248`) | `Todo` | Optional `$0` render pass: Helios Mesa solar falcon crest, Therma Caldera geothermal painting, Aero Plateau aviation painting |
+| `2` | `P3` | `Design L0-L5 ascent SVG crest badges` | `Todo` | Create Trailhead to 14er ascent SVG crest badge set (Decision 131) |
 
 ## Locked 7-Region Matrix (Decisions 125 to 140, `< 100 sq mi`)
 
@@ -60,7 +58,7 @@ flowchart LR
 
 | Document | Purpose |
 |---|---|
-| [`CLAUDE.md`](https://github.com/Colorado-Startups/brand/blob/main/CLAUDE.md) | Repo rules, precedence, verify command, PR workflow |
+| [`AGENTS.md`](https://github.com/Colorado-Startups/brand/blob/main/AGENTS.md) | Canonical repo rules, precedence, verify command, PR workflow (`CLAUDE.md` imports `@AGENTS.md`) |
 | [`decisions.md`](https://github.com/Colorado-Startups/brand/blob/main/decisions.md) | Locked brand calls (Decision 106 retired in `#296`; Decision 140 adds 7 regions) |
 | [`CHANGELOG.md`](https://github.com/Colorado-Startups/brand/blob/main/CHANGELOG.md) | Release notes and `Consumers must` checklists |
 | [`dist/README.md`](https://github.com/Colorado-Startups/brand/blob/main/dist/README.md) | Index of shipped assets in `dist/` |
@@ -73,6 +71,6 @@ Single source of truth for all character visuals (2026-12-22): `Colorado-Startup
 | Character | Reconciled Canonical Look | Upstream Source |
 | --- | --- | --- |
 | **Linken** | Hand-painted cobalt-tunic elf scout (replaces green-hat gnome and 3D render) | `dist/social/link.jpg` + `character-kit/avatars/linken-*.png` |
-| **Guildalf** | Mountain wizard with slate-grey hat and lantern staff (replaces Communitas keeper still; compiled `.riv` published in [`brand#306`](https://github.com/Colorado-Startups/brand/pull/306) closing [`brand#300`](https://github.com/Colorado-Startups/brand/issues/300)) | `dist/social/guildalf.jpg` + `dist/website/communitas*.png` + `dist/rive/keeper-communitas.riv` + `character-kit/avatars/guildalf-*.png` |
+| **Guildalf** | Mountain wizard with slate-grey hat and lantern staff (replaces Communitas keeper still; compiled `.riv` published in [`brand#306`](https://github.com/Colorado-Startups/brand/pull/306) closing [`brand#300`](https://github.com/Colorado-Startups/brand/issues/300), synced in [`website#409`](https://github.com/Colorado-Startups/website/pull/409)) | `dist/social/guildalf.jpg` + `dist/website/communitas*.png` + `dist/rive/keeper-communitas.riv` + `character-kit/avatars/guildalf-*.png` |
 | **Resourzeus** | Armored alpine atlas keeper with glowing lightning staff | `dist/social/resourzeus.jpg` + `character-kit/avatars/resourzeus-*.png` |
 | **Leaderbeard** | Braided red-beard mountain blacksmith with golden trophy (closes Decision 138 deferral) | `dist/social/leaderbeard.jpg` + `character-kit/avatars/leaderbeard-*.png` |
