@@ -15,7 +15,7 @@ flowchart LR
 | Metric | State |
 |---|---|
 | Latest region decisions | Decision 140 (`brand#294`, `951245d3`): renamed `Therma Mesa` to `Therma Caldera`, added `Helios Mesa` (Bluebird `#71BFFF`), moved `Space Peak` to Columbine (`#B296FF`). Decision 106 retired (`brand#296`, `20cf44b9`). |
-| `main` head | `675c681` (`brand#310` progress sync; signed `v5.6.1` tag `9cd8eb42` at `dd744bc` / `brand#309`, `0` open PRs, `0` open Dependabot alerts) |
+| `main` head | `9241fc9` (`brand#313` stale `v5.0.0` handoff cleanup; signed `v5.6.1` tag `9cd8eb42` at `dd744bc` / `brand#309`, `1` open draft PR `#312`, `0` open Dependabot alerts) |
 | Security | `0` open Dependabot alerts (`#2` fixed in [`brand#307`](https://github.com/Colorado-Startups/brand/pull/307); `#3` unpatched Pillow `CVE-2026-137940` dismissed as `not_used`, tracked in [`brand#308`](https://github.com/Colorado-Startups/brand/issues/308)) |
 | Latest release | [**`v5.6.1`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.6.1) (immutable, SSH-signed tag `9cd8eb42` at `dd744bc`, `SHA256SUMS` verified; bundles `#304` U42 scan, `#305` rules cleanup, `#306` Guildalf `.riv`, `#307` `transformers==5.25.0`, `#309` changelog; preceded by `v5.6.0` to `v5.0.0`) |
 | Characters (`data/world.yaml`) | 10 active: Linken, Legallas, Webseidon, Guildalf, Assistwen, Perkules, Calendriel, Resourzeus, Leaderbeard, Gameia (`Claudius` retired, transferred to `SoulCraft-Org/tekton`, Decision 142) |
