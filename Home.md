@@ -29,7 +29,7 @@ flowchart LR
 
 | Pos | Priority | Issue / Card | Status | Next Concrete Action |
 |---:|---|---|---|---|
-| `0` | `P3` | [`#295`](https://github.com/Colorado-Startups/brand/issues/295) Custom region art (consolidates `#248`) | `In Progress` | `$0` ZeroGPU pass shipped in [`brand#321`](https://github.com/Colorado-Startups/brand/pull/321) (Decision 144); only optional 35-credit Meshy Pro `helios-mesa.glb` remains awaiting owner credit yes. `website` `brand.lock.json` is ready to pull `#321` art after `website#450` (`3d81573c`). |
+| `0` | `P3` | [`#295`](https://github.com/Colorado-Startups/brand/issues/295) Custom region art (consolidates `#248`) | `In Progress` | `$0` ZeroGPU pass shipped in [`brand#321`](https://github.com/Colorado-Startups/brand/pull/321) (Decision 144) and synced live into [`website#455`](https://github.com/Colorado-Startups/website/pull/455) (`86b5540a`, `brand.lock.json` `148` files, 3 `.co` Workers redeployed, `80/80` `sites:check`, `website-private#1001` `00863064`); only optional 35-credit Meshy Pro `helios-mesa.glb` remains awaiting owner credit yes. |
 
 ## Locked 7-Region Matrix (Decisions 125 to 140, `< 100 sq mi`)
 
