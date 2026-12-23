@@ -15,7 +15,7 @@ flowchart LR
 | Metric | State |
 |---|---|
 | Latest region decisions | Decision 140 (`brand#294`, `951245d3`): renamed `Therma Mesa` to `Therma Caldera`, added `Helios Mesa` (Bluebird `#71BFFF`), moved `Space Peak` to Columbine (`#B296FF`). Decision 106 retired (`brand#296`, `20cf44b9`). |
-| `main` head | `2bc37a74` (`brand#321` Decision 144 `$0` ZeroGPU custom region art pass for Helios Mesa crest/seal/Rive/LTX clip + Therma Caldera and Aero Plateau hero paintings, part of `#295`; preceded by `brand#320` `29928e2` 10/10 3D character manifest + 2 FIBO 2.0 calls reconciled, `brand#318` `f11577f` cross-worktree atomic lock on `fibo_budget.py`, `brand#319` `afd052c` / `brand#317` `243d7aa` L0-L5 ascent SVG crest badges wired live in `website#450` `3d81573c`, `brand#315` `8414407` marking `49/49` units complete, `brand#314` `73cc1e7` U40, `brand#312` `023f0e0`, and signed `v5.6.1` tag `9cd8eb42` at `dd744bc`; `0` open PRs, `0` open Dependabot alerts) |
+| `main` head | `b8acc37` (`brand#322` tracker sync, `brand#321` `2bc37a74` Decision 144 `$0` ZeroGPU custom region art pass for Helios Mesa crest/seal/Rive/LTX clip + Therma Caldera and Aero Plateau hero paintings, part of `#295`; preceded by `brand#320` `29928e2` 10/10 3D character manifest + 2 FIBO 2.0 calls reconciled, `brand#318` `f11577f` cross-worktree atomic lock on `fibo_budget.py`, `brand#319` `afd052c` / `brand#317` `243d7aa` L0-L5 ascent SVG crest badges wired live in `website#450` `3d81573c`, `brand#315` `8414407` marking `49/49` units complete, `brand#314` `73cc1e7` U40, `brand#312` `023f0e0`, and signed `v5.6.1` tag `9cd8eb42` at `dd744bc`; `0` open PRs, `0` open Dependabot alerts) |
 | Brand update plan | `49/49` units complete (`#92` closed; live-verified on [`/brand/quality/`](https://colorado-startups.github.io/brand/quality/) and [`/brand/quality/process.html`](https://colorado-startups.github.io/brand/quality/process.html), `0` console errors, Quality `78` / Speed `83` / Consumption `91`) |
 | Security | `0` open Dependabot alerts (`#2` fixed in [`brand#307`](https://github.com/Colorado-Startups/brand/pull/307); `#3` unpatched Pillow `CVE-2026-137940` dismissed as `not_used`, tracked in [`brand#308`](https://github.com/Colorado-Startups/brand/issues/308)) |
 | Latest release | [**`v5.6.1`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.6.1) (immutable, SSH-signed tag `9cd8eb42` at `dd744bc`, `SHA256SUMS` verified; bundles `#304` U42 scan, `#305` rules cleanup, `#306` Guildalf `.riv`, `#307` `transformers==5.25.0`, `#309` changelog; preceded by `v5.6.0` to `v5.0.0`) |
@@ -23,13 +23,13 @@ flowchart LR
 | Keepers (`data/world.yaml`) | 9 active: Guildalf (`communitas`), Resourcus, Publicus, Ascendus, Venturus, Sponsorus, Mentorus, Eventus, Perkus (Decision 142) |
 | Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) |
 | Locked 7 regions | Photon Mountain · Fusion Canyon · Space Peak · Therma Caldera · Helios Mesa · Aero Plateau · Genome Basin |
-| Spend | `$0` (free GitHub runners + Chrome + Starter tiers) |
+| Spend | `$0` billed (`2026-12` FIBO `77/1950`, Bria `0` mills, HF ZeroGPU `9.0/40 min`, `$2.00` credit untouched, Meshy Pro `780` credits) |
 
 ## Next Session Pickup (Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5))
 
 | Pos | Priority | Issue / Card | Status | Next Concrete Action |
 |---:|---|---|---|---|
-| `0` | `P3` | [`#295`](https://github.com/Colorado-Startups/brand/issues/295) Custom region art (consolidates `#248`) | `Todo` | Optional `$0` render pass: Helios Mesa solar falcon crest, Therma Caldera geothermal painting, Aero Plateau aviation painting |
+| `0` | `P3` | [`#295`](https://github.com/Colorado-Startups/brand/issues/295) Custom region art (consolidates `#248`) | `In Progress` | `$0` ZeroGPU pass shipped in [`brand#321`](https://github.com/Colorado-Startups/brand/pull/321) (Decision 144); only optional 35-credit Meshy Pro `helios-mesa.glb` remains awaiting owner credit yes. `website` `brand.lock.json` is ready to pull `#321` art after `website#450` (`3d81573c`). |
 
 ## Locked 7-Region Matrix (Decisions 125 to 140, `< 100 sq mi`)
 
