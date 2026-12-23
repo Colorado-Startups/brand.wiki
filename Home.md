@@ -15,7 +15,8 @@ flowchart LR
 | Metric | State |
 |---|---|
 | Latest region decisions | Decision 140 (`brand#294`, `951245d3`): renamed `Therma Mesa` to `Therma Caldera`, added `Helios Mesa` (Bluebird `#71BFFF`), moved `Space Peak` to Columbine (`#B296FF`). Decision 106 retired (`brand#296`, `20cf44b9`). |
-| `main` head | `023f0e0` (`brand#312` removed robotic marketing copy and prose-policing rules, closes `#311`; preceded by `brand#313` `9241fc9` stale `v5.0.0` handoff cleanup; signed `v5.6.1` tag `9cd8eb42` at `dd744bc` / `brand#309`, `0` open PRs, `0` open Dependabot alerts) |
+| `main` head | `8414407` (`brand#315` marked `49/49` brand update plan units complete; preceded by `brand#314` `73cc1e7` U40 per-feature Quality/Speed/Consumption tabs closing `#92`, `brand#312` `023f0e0`, and signed `v5.6.1` tag `9cd8eb42` at `dd744bc`; `0` open PRs, `0` open Dependabot alerts) |
+| Brand update plan | `49/49` units complete (`#92` closed; live-verified on [`/brand/quality/`](https://colorado-startups.github.io/brand/quality/) and [`/brand/quality/process.html`](https://colorado-startups.github.io/brand/quality/process.html), `0` console errors, Quality `78` / Speed `83` / Consumption `91`) |
 | Security | `0` open Dependabot alerts (`#2` fixed in [`brand#307`](https://github.com/Colorado-Startups/brand/pull/307); `#3` unpatched Pillow `CVE-2026-137940` dismissed as `not_used`, tracked in [`brand#308`](https://github.com/Colorado-Startups/brand/issues/308)) |
 | Latest release | [**`v5.6.1`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.6.1) (immutable, SSH-signed tag `9cd8eb42` at `dd744bc`, `SHA256SUMS` verified; bundles `#304` U42 scan, `#305` rules cleanup, `#306` Guildalf `.riv`, `#307` `transformers==5.25.0`, `#309` changelog; preceded by `v5.6.0` to `v5.0.0`) |
 | Characters (`data/world.yaml`) | 10 active: Linken, Legallas, Webseidon, Guildalf, Assistwen, Perkules, Calendriel, Resourzeus, Leaderbeard, Gameia (`Claudius` retired, transferred to `SoulCraft-Org/tekton`, Decision 142) |
@@ -28,9 +29,8 @@ flowchart LR
 
 | Pos | Priority | Issue / Card | Status | Next Concrete Action |
 |---:|---|---|---|---|
-| `0` | `P3` | [`#92`](https://github.com/Colorado-Startups/brand/issues/92) Quality feature tabs | `Todo` | Build per-feature Quality/Speed/Consumption tabs (`U40`) |
-| `1` | `P3` | [`#295`](https://github.com/Colorado-Startups/brand/issues/295) Custom region art (consolidates `#248`) | `Todo` | Optional `$0` render pass: Helios Mesa solar falcon crest, Therma Caldera geothermal painting, Aero Plateau aviation painting |
-| `2` | `P3` | `Design L0-L5 ascent SVG crest badges` | `Todo` | Create Trailhead to 14er ascent SVG crest badge set (Decision 131) |
+| `0` | `P3` | [`#295`](https://github.com/Colorado-Startups/brand/issues/295) Custom region art (consolidates `#248`) | `Todo` | Optional `$0` render pass: Helios Mesa solar falcon crest, Therma Caldera geothermal painting, Aero Plateau aviation painting |
+| `1` | `P3` | `Design L0-L5 ascent SVG crest badges` | `Todo` | Create Trailhead to 14er ascent SVG crest badge set (Decision 131) |
 
 ## Locked 7-Region Matrix (Decisions 125 to 140, `< 100 sq mi`)
 
