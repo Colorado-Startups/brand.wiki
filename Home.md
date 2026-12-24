@@ -15,21 +15,22 @@ flowchart LR
 | Metric | State |
 |---|---|
 | Latest region decisions | Decision 140 (`brand#294`, `951245d3`): renamed `Therma Mesa` to `Therma Caldera`, added `Helios Mesa` (Bluebird `#71BFFF`), moved `Space Peak` to Columbine (`#B296FF`). Decision 106 retired (`brand#296`, `20cf44b9`). |
-| `main` head | `24fd2af` (`brand#324` Wave 4, Gate R, and 7-region doc drift cleanup; preceded by signed `v5.7.0` release `brand#323` `47bb8c1`, tag `7878237b`; `brand#322` `b8acc37` tracker sync; `brand#321` `2bc37a74` Decision 144 `$0` ZeroGPU custom region art pass for Helios Mesa crest/seal/Rive/LTX clip + Therma Caldera and Aero Plateau hero paintings, part of `#295`; `brand#320` `29928e2`; `brand#318` `f11577f`; `brand#317` `243d7aa` L0-L5 ascent SVG crest badges; `brand#314` `73cc1e7` U40; `0` open Dependabot alerts) |
+| `main` head | `6ec4c92` (`brand#330` tracker and doc sync to `v5.8.1`; preceded by signed `v5.8.1` release `brand#329` `38dabe2`, tag `7f9d719d`; `brand#328` `9850989` `v5.8.0` prep; `brand#327` `37f4298` Decision 145 Helios Mesa Grand Mesa painting + social/templates + 3D solar falcon statue, closing `#295` and `#326`; `brand#324` `24fd2af`; `v5.7.0` `brand#323` `47bb8c1`, tag `7878237b`; `0` open Dependabot alerts) |
 | Brand update plan | `49/49` units complete (`#92` closed; live-verified on [`/brand/quality/`](https://colorado-startups.github.io/brand/quality/) and [`/brand/quality/process.html`](https://colorado-startups.github.io/brand/quality/process.html), `0` console errors, Quality `78` / Speed `83` / Consumption `91`) |
 | Security | `0` open Dependabot alerts (`#2` fixed in [`brand#307`](https://github.com/Colorado-Startups/brand/pull/307); `#3` unpatched Pillow `CVE-2026-137940` dismissed as `not_used`, tracked in [`brand#308`](https://github.com/Colorado-Startups/brand/issues/308)) |
-| Latest release | [**`v5.7.0`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.7.0) (immutable, SSH-signed tag `7878237b` at `47bb8c1`, `verified: true`, `426` `dist/` files, `421` downloads, `SHA256SUMS` verified; Decisions `143` and `144`; `website` pinned to `v5.7.0` with `148` files in `website#458` `44b5f0fc` after `website#455` `86b5540a`) |
+| Latest release | [**`v5.8.1`**](https://github.com/Colorado-Startups/brand/releases/tag/v5.8.1) (immutable, SSH-signed tag `7f9d719d` at `38dabe2`, `verified: true`, `428` `dist/` files, `423` downloads, `SHA256SUMS` verified; Decision `145`; `website` pinned to `v5.8.1` with `150` files and `8/8` 3D crest viewers live in `website#474` `75ff3f03` after `website#467` `a09c2f11`) |
 | Characters (`data/world.yaml`) | 10 active: Linken, Legallas, Webseidon, Guildalf, Assistwen, Perkules, Calendriel, Resourzeus, Leaderbeard, Gameia (`Claudius` retired, transferred to `SoulCraft-Org/tekton`, Decision 142) |
 | Keepers (`data/world.yaml`) | 9 active: Guildalf (`communitas`), Resourcus, Publicus, Ascendus, Venturus, Sponsorus, Mentorus, Eventus, Perkus (Decision 142) |
 | Live Brand Guide | [`colorado-startups.github.io/brand/`](https://colorado-startups.github.io/brand/) |
 | Locked 7 regions | Photon Mountain · Fusion Canyon · Space Peak · Therma Caldera · Helios Mesa · Aero Plateau · Genome Basin |
-| Spend | `$0` billed (`2026-12` FIBO `77/1950`, Bria `0` mills, HF ZeroGPU `9.0/40 min`, `$2.00` credit untouched, Meshy Pro `780` credits) |
+| Spend | `$0` billed (`2026-12` FIBO `79/1950`, Bria `0` mills, HF ZeroGPU `~10.5/40 min` (`9.0` Chrome read + `90.3 s` in `#327`), `$2.00` credit untouched, Meshy Pro `750` credits: `600` monthly + `150` permanent) |
 
 ## Next Session Pickup (Board [`#5`](https://github.com/orgs/Colorado-Startups/projects/5))
 
 | Pos | Priority | Issue / Card | Status | Next Concrete Action |
 |---:|---|---|---|---|
-| `0` | `P3` | [`#295`](https://github.com/Colorado-Startups/brand/issues/295) Custom region art (consolidates `#248`) | `In Progress` | `$0` ZeroGPU pass shipped in [`brand#321`](https://github.com/Colorado-Startups/brand/pull/321) (Decision 144) and synced live into [`website#455`](https://github.com/Colorado-Startups/website/pull/455) (`86b5540a`, `brand.lock.json` `148` files, 3 `.co` Workers redeployed, `80/80` `sites:check`, `website-private#1001` `00863064`); only optional 35-credit Meshy Pro `helios-mesa.glb` remains awaiting owner credit yes. |
+| `0` | `P3` | [`#295`](https://github.com/Colorado-Startups/brand/issues/295) Custom region art (consolidates `#248`) & [`#326`](https://github.com/Colorado-Startups/brand/issues/326) Helios Mesa painting | `Done` | Closed in [`brand#327`](https://github.com/Colorado-Startups/brand/pull/327) (`37f4298`, Decision 145): Grand Mesa / Colorado National Monument / Grand Valley painting, top-right social card, `focus: 0.25` templates, and `dist/3d/helios-mesa.glb` (`2,980,852` B, `30` Meshy Pro credits, `$0` billed). Shipped in signed `v5.8.1` and live in `website#474` (`8/8` 3D GLBs). |
+| `1` | `P2` | `Helios Mesa Motion Parity & 7-Region Sunlit LTX-2.5 Video Loops` (Board `#5` DraftIssue) | `In Progress` | Helios Mesa crest/painting/3D/Rive/clip parity complete; remaining scope is 7-region sunlit LTX-2.5 ambient hero video loops on `$0` ZeroGPU + Comfy Cloud. |
 
 ## Locked 7-Region Matrix (Decisions 125 to 140, `< 100 sq mi`)
 
