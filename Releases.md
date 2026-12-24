@@ -33,7 +33,7 @@ flowchart LR
 
 ## 🔄 Consumer Pull Steps (`v5.10.0` Latest)
 
-1. Bump `brand.lock.json` to signed tag `v5.10.0` (`dfb2244`, tag object `3c276c50`; `website` is pinned to `v5.10.0` in [`website#501`](https://github.com/Colorado-Startups/website/pull/501) `67aeda2e` with `175/175` files matched; Wave 1 `#43`, `#48`, `#49` and Wave 2 `7/7` regional repos are pinned to `v5.10.0`).
+1. Bump `brand.lock.json` to signed tag `v5.10.0` (`dfb2244`, tag object `3c276c50`; `website` is pinned to `v5.10.0` in [`website#501`](https://github.com/Colorado-Startups/website/pull/501) `67aeda2e` with `175/175` files matched; Wave 1 Boards `#43`, `#48`, `#49` (`colympus#37` and `colympus-app#45` pin `v5.10.0`, `character-kit#108` rename) and Wave 2 `7/7` regional repos are complete).
 2. Pull assets via `scripts/brand/pull.mjs` and verify every SHA-256 against `dist/brand.json` (`aa0dec0fe7972fcd926b1c41bd700466b9e25ddca1a8f093bbf73cd5868bf744`, `444` downloads).
 3. Consumers upgrading from `v5.9.0` adopt the **Hero Agents** wording (Decision 147) while keeping explicit AI-powered disclosures and `alt_text`.
 
